@@ -1,6 +1,7 @@
 # 🛡️ DataCopilot AI: Air-Gapped AI Data Copilot & Power BI Generator
 
 [![CI](https://github.com/Nikish1429/datacopilot-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Nikish1429/datacopilot-ai/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B.svg)](https://datacopilot-ai-rttc3g33ya6kqpvnq5kebv.streamlit.app/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Air-Gapped](https://img.shields.io/badge/network-zero--cloud--egress-059669.svg)](#air-gapped-security-model)
