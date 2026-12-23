@@ -1,0 +1,801 @@
+order_id,order_date,customer_name,customer_email,phone,payment_card,category,region,sales_channel,quantity,unit_price,discount_pct,shipping_cost,revenue
+ORD-50000,2025-04-13,Fiona Smith,fiona.smith0@shopper.org,(250) 458-6248,4532-9267-9163-4079,Electronics,South,Retail Store,3,122.49,5.59,13.92,346.93
+ORD-50001,2024-10-30,Ethan Smith,ethan.smith1@shopper.org,(783) 253-6547,4532-0248-3457-3585,Furniture,West,Retail Store,7,110.48,9.82,24.67,697.42
+ORD-50002,2024-07-28,Aarav Gupta,aarav.gupta2@shopper.org,(626) 280-7694,4532-0423-4087-9015,Furniture,West,Online,8,126.79,10.41,16.96,908.73
+ORD-50003,2025-01-29,Maya Smith,maya.smith3@shopper.org,(810) 373-2611,4532-8055-4408-0188,Furniture,South,Retail Store,5,197.91,14.93,6.2,841.81
+ORD-50004,2024-03-18,Kavya Brown,kavya.brown4@shopper.org,(430) 637-6513,4532-4517-7249-1555,Office Supplies,South,Enterprise B2B,4,134.15,8.38,19.78,491.63
+ORD-50005,2025-09-18,Rohan Menon,rohan.menon5@shopper.org,(360) 486-2965,4532-2937-3009-3036,Furniture,East,Enterprise B2B,4,126.06,4.79,20.88,480.09
+ORD-50006,2024-07-15,Karthik Wilson,karthik.wilson6@shopper.org,(421) 394-1137,4532-2306-1246-1956,Furniture,East,Online,5,33.09,6.97,12.57,153.92
+ORD-50007,2025-05-18,Kavya Brown,kavya.brown7@shopper.org,(733) 818-3156,4532-8471-7644-1361,Apparel,East,Retail Store,7,97.88,8.32,19.49,628.15
+ORD-50008,2024-06-02,Liam Miller,liam.miller8@shopper.org,(419) 792-9894,4532-8494-8937-9825,Furniture,South,Online,2,126.76,7.21,10.35,235.24
+ORD-50009,2024-12-26,Priya Patel,priya.patel9@shopper.org,(495) 771-5122,4532-2301-1298-7930,Furniture,North,Retail Store,5,151.44,11.64,18.94,669.06
+ORD-50010,2025-06-12,Alice Davis,alice.davis10@shopper.org,(486) 631-1249,4532-4779-5459-1185,Electronics,East,Retail Store,7,83.93,14.67,19.39,501.32
+ORD-50011,2025-11-24,Charlie Gupta,charlie.gupta11@shopper.org,(736) 344-9829,4532-4071-5125-5425,Electronics,South,Online,8,2555.43,5.21,482.67,19378.34
+ORD-50012,2025-09-17,Bob Patel,bob.patel12@shopper.org,(519) 599-2338,4532-4053-6718-7242,Apparel,West,Online,4,123.08,7.57,20.85,455.05
+ORD-50013,2025-05-24,Karthik Menon,karthik.menon13@shopper.org,(829) 565-5431,4532-3011-4091-5209,Electronics,South,Enterprise B2B,7,124.89,4.22,24.33,837.34
+ORD-50014,2024-07-13,Liam Sharma,liam.sharma14@shopper.org,(393) 545-5982,4532-7504-4325-4395,Apparel,North,Online,6,199.26,11.98,22.26,1052.33
+ORD-50015,2024-08-06,Noah Smith,noah.smith15@shopper.org,(598) 213-5718,4532-0080-5609-4594,Electronics,North,Enterprise B2B,4,192.75,8.87,4.25,702.61
+ORD-50016,2025-11-09,Lucas Taylor,lucas.taylor16@shopper.org,(566) 850-9463,4532-1768-2249-9809,Electronics,East,Online,3,94.51,7.22,24.18,263.06
+ORD-50017,2024-01-01,Meera Verma,meera.verma17@shopper.org,(747) 435-3895,4532-3048-5442-1976,Office Supplies,North,Retail Store,3,72.24,8.1,22.01,199.17
+ORD-50018,2024-09-19,Alice Kumar,alice.kumar18@shopper.org,(717) 813-7684,4532-9233-1117-5261,Furniture,North,Enterprise B2B,7,164.27,12.93,7.92,1001.21
+ORD-50019,2024-02-28,Aarav Smith,aarav.smith19@shopper.org,(841) 416-8085,4532-3153-0439-8374,Furniture,West,Retail Store,6,4635.99,11.6,863.38,24589.29
+ORD-50020,2024-10-03,Sophia Reddy,sophia.reddy20@shopper.org,(686) 588-9508,4532-7560-3749-6011,Office Supplies,West,Online,7,91.13,5.31,17.2,604.04
+ORD-50021,2025-07-31,Charlie Davis,charlie.davis21@shopper.org,(432) 436-3645,4532-1446-1405-4752,Electronics,North,Online,13,99.41,9.95,10.28,1163.74
+ORD-50022,2024-03-07,Noah Patel,noah.patel22@shopper.org,(789) 228-6423,4532-6947-2088-9616,Electronics,East,Retail Store,7,128.32,12.78,21.66,783.44
+ORD-50023,2025-08-26,Rohan Wilson,rohan.wilson23@shopper.org,(826) 476-4085,4532-9714-5852-9550,Office Supplies,West,Retail Store,8,182.3,14.37,11.61,1248.83
+ORD-50024,2025-11-22,Grace Taylor,grace.taylor24@shopper.org,(449) 392-2827,4532-1922-5880-1871,Apparel,North,Online,5,162.74,7.64,21.8,751.53
+ORD-50025,2025-08-12,Neha Verma,neha.verma25@shopper.org,(308) 463-9492,4532-3949-9803-8463,Furniture,East,Retail Store,7,172.48,4.81,7.12,1149.29
+ORD-50026,2025-02-17,Sneha Menon,sneha.menon26@shopper.org,(635) 751-2531,4532-3696-5613-5306,Furniture,North,Enterprise B2B,8,65.91,16.81,24.6,438.64
+ORD-50027,2024-08-19,Noah Sharma,noah.sharma27@shopper.org,(717) 420-2611,4532-4071-7749-8298,Electronics,West,Enterprise B2B,10,132.7,9.22,13.3,1204.65
+ORD-50028,2024-10-22,Fiona Johnson,fiona.johnson28@shopper.org,(525) 761-8216,4532-5713-5438-1724,Office Supplies,East,Enterprise B2B,5,161.18,4.99,0.0,765.69
+ORD-50029,2024-02-14,Neha Johnson,neha.johnson29@shopper.org,(700) 316-4144,4532-8102-5079-4931,Furniture,West,Enterprise B2B,4,115.78,5.71,19.2,436.68
+ORD-50030,2024-03-06,Priya Williams,priya.williams30@shopper.org,(437) 535-4831,4532-9492-6550-1434,Office Supplies,North,Enterprise B2B,6,137.11,12.9,1.0,716.54
+ORD-50031,2024-09-25,Neha Kumar,neha.kumar31@shopper.org,(242) 859-4896,4532-5376-1565-5131,Apparel,East,Online,4,153.83,15.17,12.65,521.98
+ORD-50032,2024-08-24,Bob Taylor,bob.taylor32@shopper.org,(628) 653-5973,4532-3645-1041-8493,Electronics,North,Online,4,106.93,5.9,25.76,402.48
+ORD-50033,2024-06-27,Isaac Nair,isaac.nair33@shopper.org,(853) 281-6974,4532-0703-8536-6143,Electronics,South,Online,5,160.94,3.98,15.4,772.67
+ORD-50034,2025-08-11,Isaac Williams,isaac.williams34@shopper.org,(327) 378-4629,4532-0297-5538-4102,Office Supplies,North,Retail Store,5,139.43,10.56,28.41,623.53
+ORD-50035,2025-01-19,Ethan Reddy,ethan.reddy35@shopper.org,(516) 873-6693,4532-0231-1961-5335,Furniture,West,Enterprise B2B,4,88.22,0.0,7.5,352.88
+ORD-50036,2025-04-07,Arjun Taylor,arjun.taylor36@shopper.org,(845) 340-6060,4532-3255-8559-1019,Furniture,South,Retail Store,8,101.95,14.68,27.32,695.87
+ORD-50037,2024-10-15,Noah Patel,noah.patel37@shopper.org,(217) 335-1075,4532-5801-8675-9288,Furniture,North,Retail Store,5,95.9,2.17,28.15,469.09
+ORD-50038,2025-08-17,Fiona Jones,fiona.jones38@shopper.org,(694) 811-6716,4532-7784-2542-2755,Apparel,East,Online,2,107.92,8.27,13.89,197.99
+ORD-50039,2025-09-03,Ethan Patel,ethan.patel39@shopper.org,(291) 232-9975,4532-4328-6998-7333,Electronics,West,Retail Store,1,178.13,8.72,18.27,162.6
+ORD-50040,2025-03-26,Ethan Davis,ethan.davis40@shopper.org,(384) 333-4728,4532-7455-5503-5087,Electronics,North,Retail Store,3,154.54,12.27,16.5,406.73
+ORD-50041,2025-05-27,Isaac Johnson,isaac.johnson41@shopper.org,(725) 701-9746,4532-6976-3598-4562,Apparel,North,Online,7,2809.81,0.0,452.28,19668.67
+ORD-50042,2024-10-06,Fiona Gupta,fiona.gupta42@shopper.org,(534) 796-4685,4532-3936-9575-7250,Apparel,North,Online,3,105.71,4.31,18.41,303.46
+ORD-50043,2025-06-22,Olivia Williams,olivia.williams43@shopper.org,(222) 703-3220,4532-7785-6436-6524,Furniture,West,Enterprise B2B,1,173.97,10.07,17.09,156.45
+ORD-50044,2024-08-31,Divya Brown,divya.brown44@shopper.org,(581) 688-9578,4532-3512-3015-4664,Office Supplies,South,Retail Store,3,86.26,3.69,25.42,249.23
+ORD-50045,2025-02-27,Bob Smith,bob.smith45@shopper.org,(551) 309-2630,4532-2883-8313-4160,Furniture,East,Retail Store,8,120.43,12.62,14.11,841.85
+ORD-50046,2025-02-12,Diana Brown,diana.brown46@shopper.org,(252) 691-7603,4532-0050-3993-9556,Furniture,West,Retail Store,3,114.9,9.59,34.45,311.64
+ORD-50047,2025-10-24,Siddharth Anderson,siddharth.anderson47@shopper.org,(609) 275-6705,4532-7675-8394-9634,Electronics,West,Online,8,157.91,0.0,5.89,1263.28
+ORD-50048,2024-04-19,Nikhil Brown,nikhil.brown48@shopper.org,(894) 873-4664,4532-5689-1636-2788,Apparel,West,Enterprise B2B,2,94.94,2.66,12.06,184.83
+ORD-50049,2024-03-14,Julia Taylor,julia.taylor49@shopper.org,(615) 887-9098,4532-5823-9861-1976,Furniture,North,Online,4,143.12,6.92,16.39,532.86
+ORD-50050,2025-10-27,Meera Davis,meera.davis50@shopper.org,(608) 413-7717,4532-6891-0410-3469,Apparel,West,Enterprise B2B,6,144.87,7.44,20.19,804.55
+ORD-50051,2025-02-19,Alice Taylor,alice.taylor51@shopper.org,(278) 634-4824,4532-6975-9781-9269,Apparel,West,Online,3,139.22,9.14,14.9,379.49
+ORD-50052,2025-03-18,Nikhil Menon,nikhil.menon52@shopper.org,(472) 543-7274,4532-0696-1471-8520,Apparel,North,Online,2,63.9,8.45,20.59,117.0
+ORD-50053,2024-11-12,Diana Anderson,diana.anderson53@shopper.org,(863) 747-4745,4532-7645-4413-5429,Apparel,South,Online,4,177.92,7.13,15.55,660.94
+ORD-50054,2024-01-10,Siddharth Verma,siddharth.verma54@shopper.org,(626) 297-4126,4532-9239-4969-8965,Apparel,West,Retail Store,6,73.15,5.85,16.64,413.22
+ORD-50055,2024-08-06,Divya Iyer,divya.iyer55@shopper.org,(571) 673-6959,4532-5823-5185-8861,Apparel,South,Online,3,181.4,0.35,15.15,542.3
+ORD-50056,2025-03-25,Sophia Wilson,sophia.wilson56@shopper.org,(845) 843-8873,4532-7700-4433-3935,Apparel,North,Enterprise B2B,7,80.14,14.26,22.54,480.98
+ORD-50057,2025-03-29,Maya Wilson,maya.wilson57@shopper.org,(526) 512-4989,4532-3961-9402-9923,Office Supplies,East,Retail Store,7,136.75,7.03,6.13,889.96
+ORD-50058,2024-07-04,Siddharth Brown,siddharth.brown58@shopper.org,(894) 246-2840,4532-5836-4499-6559,Office Supplies,North,Online,7,72.26,0.0,15.5,505.82
+ORD-50059,2025-10-18,Isaac Brown,isaac.brown59@shopper.org,(324) 666-8260,4532-3134-0852-9390,Apparel,West,Retail Store,1,124.64,17.09,17.8,103.34
+ORD-50060,2025-01-12,Sneha Wilson,sneha.wilson60@shopper.org,(623) 322-1427,4532-0005-9119-1670,Furniture,West,Retail Store,6,129.35,3.06,21.31,752.35
+ORD-50061,2024-05-12,Karthik Brown,karthik.brown61@shopper.org,(623) 334-1795,4532-1023-6658-6603,Electronics,East,Retail Store,6,82.86,7.68,14.49,458.98
+ORD-50062,2024-04-20,Ananya Sharma,ananya.sharma62@shopper.org,(813) 384-5891,4532-6910-1273-8105,Electronics,East,Retail Store,5,123.65,3.79,15.89,594.82
+ORD-50063,2025-09-08,Divya Nair,divya.nair63@shopper.org,(575) 837-5572,4532-3652-4704-9881,Furniture,West,Online,3,110.11,11.37,17.53,292.77
+ORD-50064,2024-07-22,Arjun Davis,arjun.davis64@shopper.org,(843) 806-9796,4532-8779-2240-7366,Electronics,West,Online,3,72.27,0.0,17.82,216.81
+ORD-50065,2024-10-05,Neha Smith,neha.smith65@shopper.org,(388) 353-1493,4532-2983-4078-4551,Office Supplies,North,Retail Store,5,148.72,0.21,7.58,742.04
+ORD-50066,2025-09-02,Julia Brown,julia.brown66@shopper.org,(621) 806-8932,4532-4589-5868-6551,Furniture,North,Online,3,193.91,16.7,31.31,484.58
+ORD-50067,2025-05-04,Liam Brown,liam.brown67@shopper.org,(392) 668-5065,4532-3569-6328-0792,Furniture,West,Retail Store,3,175.48,10.69,20.88,470.16
+ORD-50068,2025-10-16,Liam Wilson,liam.wilson68@shopper.org,(586) 716-3668,4532-6874-4172-9186,Apparel,West,Enterprise B2B,7,189.05,10.66,27.01,1182.28
+ORD-50069,2025-01-05,Sneha Miller,sneha.miller69@shopper.org,(286) 693-4258,4532-7538-7395-6604,Electronics,East,Retail Store,4,164.22,2.5,27.79,640.46
+ORD-50070,2024-04-03,Isaac Nair,isaac.nair70@shopper.org,(373) 267-6887,4532-6375-9385-9695,Furniture,South,Enterprise B2B,3,138.44,3.2,9.83,402.03
+ORD-50071,2025-01-19,Aarav Jones,aarav.jones71@shopper.org,(379) 652-5099,4532-4814-2806-5859,Furniture,South,Retail Store,2,66.08,0.0,9.95,132.16
+ORD-50072,2024-10-13,Aarav Wilson,aarav.wilson72@shopper.org,(639) 760-8062,4532-3234-1701-3286,Electronics,North,Online,7,161.91,6.94,16.91,1054.71
+ORD-50073,2024-03-18,Ananya Sharma,ananya.sharma73@shopper.org,(736) 814-3359,4532-8439-6479-7890,Office Supplies,East,Online,5,207.69,10.84,6.78,925.88
+ORD-50074,2024-07-12,Meera Davis,meera.davis74@shopper.org,(868) 864-3405,4532-4136-5019-2663,Office Supplies,East,Retail Store,2,96.85,9.64,10.36,175.03
+ORD-50075,2025-02-16,Alice Jinkala,alice.jinkala75@shopper.org,(672) 361-8514,4532-8258-4155-9718,Office Supplies,East,Retail Store,3,77.7,10.04,27.65,209.7
+ORD-50076,2024-11-20,Grace Jones,grace.jones76@shopper.org,(646) 766-2411,4532-4287-8307-7110,Furniture,West,Retail Store,5,81.65,9.43,37.09,369.75
+ORD-50077,2024-02-21,Hannah Iyer,hannah.iyer77@shopper.org,(340) 659-8154,4532-6173-4933-4151,Apparel,South,Online,5,110.9,14.65,17.14,473.27
+ORD-50078,2024-02-26,Siddharth Johnson,siddharth.johnson78@shopper.org,(372) 818-6570,4532-5910-2054-5858,Electronics,North,Retail Store,5,204.27,7.59,16.76,943.83
+ORD-50079,2024-02-03,Alice Taylor,alice.taylor79@shopper.org,(209) 204-4746,4532-2623-4363-1623,Apparel,South,Enterprise B2B,7,198.69,0.38,19.16,1385.54
+ORD-50080,2025-05-27,Vikram Kumar,vikram.kumar80@shopper.org,(628) 620-7503,4532-1763-1146-0577,Office Supplies,West,Enterprise B2B,8,59.6,5.68,12.15,449.72
+ORD-50081,2025-09-26,Maya Taylor,maya.taylor81@shopper.org,(581) 340-8560,4532-7434-4518-6632,Furniture,West,Online,4,119.15,9.15,17.73,432.99
+ORD-50082,2024-01-08,Neha Brown,neha.brown82@shopper.org,(727) 377-2283,4532-0068-6131-7580,Furniture,East,Online,5,139.39,4.63,12.86,664.68
+ORD-50083,2025-11-07,Karthik Miller,karthik.miller83@shopper.org,(210) 396-2096,4532-1817-1294-8105,Electronics,East,Online,3,148.29,2.13,20.61,435.39
+ORD-50084,2025-08-22,Fiona Brown,fiona.brown84@shopper.org,(451) 585-6467,4532-1226-6436-2598,Electronics,West,Enterprise B2B,2,214.16,6.19,19.77,401.81
+ORD-50085,2025-04-23,Julia Anderson,julia.anderson85@shopper.org,(453) 376-7312,4532-0852-2019-0839,Furniture,East,Retail Store,4,79.0,9.09,19.14,287.28
+ORD-50086,2025-08-23,Karthik Menon,karthik.menon86@shopper.org,(501) 749-5583,4532-1709-4965-0709,Electronics,South,Retail Store,2,101.15,11.53,22.45,178.97
+ORD-50087,2024-11-19,Meera Nair,meera.nair87@shopper.org,(696) 580-6429,4532-3393-1815-7659,Office Supplies,North,Enterprise B2B,7,84.7,15.58,28.59,500.53
+ORD-50088,2025-08-23,Diana Wilson,diana.wilson88@shopper.org,(809) 229-5237,4532-7311-4050-2880,Electronics,North,Online,2,234.13,18.65,18.71,380.93
+ORD-50089,2025-10-13,Neha Sharma,neha.sharma89@shopper.org,(565) 409-1213,4532-7051-5865-7729,Office Supplies,South,Online,3,139.82,7.1,27.4,389.68
+ORD-50090,2025-01-31,Isaac Nair,isaac.nair90@shopper.org,(693) 356-9964,4532-5850-9306-5422,Electronics,North,Enterprise B2B,4,52.47,9.43,15.98,190.09
+ORD-50091,2025-06-08,Ananya Anderson,ananya.anderson91@shopper.org,(872) 796-9801,4532-5292-9802-2853,Office Supplies,North,Retail Store,7,136.81,6.49,25.94,895.52
+ORD-50092,2025-07-17,Maya Miller,maya.miller92@shopper.org,(664) 783-8172,4532-3190-8336-1264,Electronics,East,Online,3,119.98,11.44,7.24,318.76
+ORD-50093,2025-07-05,Siddharth Johnson,siddharth.johnson93@shopper.org,(716) 550-6747,4532-0416-4181-4457,Electronics,West,Online,4,119.88,0.8,29.15,475.68
+ORD-50094,2025-03-03,Isaac Jinkala,isaac.jinkala94@shopper.org,(470) 837-6947,4532-4719-5238-2499,Electronics,East,Retail Store,3,146.66,1.34,16.74,434.08
+ORD-50095,2025-05-10,Isaac Patel,isaac.patel95@shopper.org,(528) 316-1073,4532-6239-5047-9483,Electronics,West,Retail Store,5,113.89,12.52,6.19,498.15
+ORD-50096,2024-03-29,Sophia Johnson,sophia.johnson96@shopper.org,(741) 258-4750,4532-7745-2180-9391,Furniture,West,Enterprise B2B,4,161.91,0.0,7.45,647.64
+ORD-50097,2025-06-22,Liam Kumar,liam.kumar97@shopper.org,(210) 711-4515,4532-3952-1454-1669,Apparel,South,Enterprise B2B,2,28.64,2.79,27.09,55.68
+ORD-50098,2024-01-13,Noah Miller,noah.miller98@shopper.org,(770) 446-5142,4532-6258-5509-0216,Furniture,East,Enterprise B2B,7,193.09,13.74,24.92,1165.92
+ORD-50099,2025-08-20,Vikram Johnson,vikram.johnson99@shopper.org,(800) 324-1566,4532-9105-0493-3317,Furniture,East,Online,4,101.16,10.92,21.72,360.45
+ORD-50100,2024-12-23,Sneha Nair,sneha.nair100@shopper.org,(562) 319-8472,4532-4486-9749-6131,Office Supplies,North,Online,2,27.66,0.0,19.29,55.32
+ORD-50101,2025-09-07,Isaac Smith,isaac.smith101@shopper.org,(724) 554-3789,4532-8119-2446-6666,Office Supplies,East,Online,3,142.35,8.1,10.26,392.46
+ORD-50102,2025-07-28,Charlie Johnson,charlie.johnson102@shopper.org,(632) 466-3678,4532-0163-7092-6433,Apparel,West,Online,4,87.48,0.8,11.0,347.12
+ORD-50103,2024-03-04,Ananya Brown,ananya.brown103@shopper.org,(557) 439-7822,4532-5901-4216-3087,Office Supplies,West,Retail Store,6,134.16,14.02,17.02,692.1
+ORD-50104,2025-09-18,Diana Jones,diana.jones104@shopper.org,(520) 802-9447,4532-6781-4524-2220,Electronics,West,Retail Store,5,78.99,10.76,30.13,352.45
+ORD-50105,2025-02-07,Kavya Jones,kavya.jones105@shopper.org,(534) 715-4827,4532-8403-7361-2686,Apparel,North,Online,4,165.57,12.48,17.37,579.63
+ORD-50106,2024-02-27,Bob Patel,bob.patel106@shopper.org,(322) 815-2306,4532-3821-4543-0907,Office Supplies,West,Retail Store,2,110.04,12.89,29.07,191.71
+ORD-50107,2025-01-07,Kavya Verma,kavya.verma107@shopper.org,(468) 478-6604,4532-9586-2462-6527,Furniture,South,Online,9,15.0,8.3,18.83,123.8
+ORD-50108,2024-09-05,Siddharth Wilson,siddharth.wilson108@shopper.org,(885) 475-6027,4532-3728-3201-3520,Office Supplies,North,Online,4,157.6,9.28,12.5,571.9
+ORD-50109,2024-07-09,Diana Wilson,diana.wilson109@shopper.org,(883) 673-3061,4532-2793-9640-5226,Office Supplies,East,Online,4,203.75,14.08,20.29,700.25
+ORD-50110,2024-07-06,Bob Kumar,bob.kumar110@shopper.org,(361) 572-5413,4532-6799-3274-8460,Apparel,South,Retail Store,5,77.14,8.32,21.47,353.61
+ORD-50111,2024-07-01,Divya Miller,divya.miller111@shopper.org,(444) 488-6391,4532-7133-7980-3734,Apparel,West,Retail Store,4,143.5,10.4,28.99,514.3
+ORD-50112,2025-08-16,Sophia Gupta,sophia.gupta112@shopper.org,(432) 813-2935,4532-7391-8133-1010,Office Supplies,North,Retail Store,5,159.82,5.28,18.7,756.91
+ORD-50113,2024-03-11,Julia Verma,julia.verma113@shopper.org,(647) 541-4396,4532-0545-5177-5618,Furniture,West,Enterprise B2B,6,54.31,8.07,26.32,299.56
+ORD-50114,2025-03-03,Bob Miller,bob.miller114@shopper.org,(314) 827-8016,4532-5662-3627-1259,Furniture,South,Online,5,65.54,0.93,20.64,324.65
+ORD-50115,2025-05-19,Grace Iyer,grace.iyer115@shopper.org,(432) 720-4739,4532-7012-3996-7450,Electronics,East,Online,4,23.46,7.61,21.46,86.7
+ORD-50116,2025-04-26,Priya Anderson,priya.anderson116@shopper.org,(317) 668-8736,4532-7258-9516-3591,Office Supplies,North,Online,3,115.57,13.06,28.18,301.43
+ORD-50117,2024-04-04,Charlie Wilson,charlie.wilson117@shopper.org,(561) 639-9173,4532-3720-5827-2164,Office Supplies,South,Retail Store,5,5304.38,16.68,630.74,22098.05
+ORD-50118,2024-03-21,Diana Wilson,diana.wilson118@shopper.org,(742) 397-6936,4532-4220-8650-2437,Office Supplies,West,Online,6,122.37,10.5,18.76,657.13
+ORD-50119,2025-06-25,Neha Smith,neha.smith119@shopper.org,(656) 815-3212,4532-8435-1386-1197,Furniture,North,Retail Store,7,109.1,7.49,26.97,706.5
+ORD-50120,2024-09-22,Fiona Sharma,fiona.sharma120@shopper.org,(221) 715-6596,4532-7156-5290-0186,Furniture,South,Retail Store,7,75.41,12.2,15.07,463.47
+ORD-50121,2024-04-19,Isaac Verma,isaac.verma121@shopper.org,(616) 834-4744,4532-2940-1402-4077,Electronics,South,Retail Store,9,137.66,12.38,12.38,1085.56
+ORD-50122,2025-09-15,Grace Miller,grace.miller122@shopper.org,(781) 717-7460,4532-6116-2702-3008,Electronics,South,Enterprise B2B,6,124.04,5.29,23.29,704.87
+ORD-50123,2025-09-03,Lucas Davis,lucas.davis123@shopper.org,(723) 708-5620,4532-7891-7440-8556,Apparel,East,Online,5,63.16,2.9,25.69,306.64
+ORD-50124,2024-08-27,Diana Johnson,diana.johnson124@shopper.org,(377) 834-3067,4532-4675-1268-2238,Office Supplies,West,Enterprise B2B,4,158.71,7.4,10.83,587.86
+ORD-50125,2024-03-27,Hannah Johnson,hannah.johnson125@shopper.org,(385) 579-3288,4532-0807-7549-4025,Apparel,North,Retail Store,5,121.1,6.5,19.99,566.14
+ORD-50126,2025-09-11,Karthik Williams,karthik.williams126@shopper.org,(261) 519-7301,4532-1329-4605-0234,Electronics,West,Retail Store,5,55.8,0.76,22.94,276.88
+ORD-50127,2025-08-30,Fiona Wilson,fiona.wilson127@shopper.org,(392) 434-6577,4532-3438-6284-1700,Electronics,North,Retail Store,7,183.17,5.26,12.36,1214.75
+ORD-50128,2025-02-21,Meera Wilson,meera.wilson128@shopper.org,(528) 646-7915,4532-8044-8687-8154,Office Supplies,North,Online,6,25.85,17.08,19.65,128.61
+ORD-50129,2025-09-03,Sophia Smith,sophia.smith129@shopper.org,(782) 829-2870,4532-9493-7855-8289,Apparel,East,Retail Store,5,147.84,5.42,0.0,699.14
+ORD-50130,2024-04-27,Vikram Miller,vikram.miller130@shopper.org,(796) 299-4419,4532-0210-2107-5242,Electronics,North,Enterprise B2B,3,65.73,5.78,1.07,185.79
+ORD-50131,2024-05-30,Sophia Kumar,sophia.kumar131@shopper.org,(398) 751-8831,4532-1703-1845-7819,Apparel,East,Online,5,115.99,7.28,0.64,537.73
+ORD-50132,2025-08-27,Kavya Jinkala,kavya.jinkala132@shopper.org,(220) 526-3503,4532-4658-1592-7060,Office Supplies,North,Retail Store,3,89.35,8.12,23.74,246.28
+ORD-50133,2025-07-19,Diana Sharma,diana.sharma133@shopper.org,(285) 356-7553,4532-6168-9548-9146,Furniture,West,Retail Store,5,147.12,5.67,10.7,693.89
+ORD-50134,2025-02-01,Vikram Wilson,vikram.wilson134@shopper.org,(725) 292-3580,4532-6980-2412-6682,Apparel,North,Enterprise B2B,7,81.09,3.32,12.93,548.78
+ORD-50135,2025-10-12,Charlie Sharma,charlie.sharma135@shopper.org,(789) 869-7144,4532-7244-1881-1018,Furniture,North,Enterprise B2B,7,4182.37,12.84,800.4,25517.48
+ORD-50136,2025-07-06,Priya Smith,priya.smith136@shopper.org,(344) 316-1397,4532-8674-9142-0692,Office Supplies,East,Online,7,82.9,6.15,21.04,544.61
+ORD-50137,2025-09-09,Ethan Jinkala,ethan.jinkala137@shopper.org,(766) 676-7098,4532-0714-8777-5561,Furniture,South,Retail Store,10,36.21,9.67,13.47,327.08
+ORD-50138,2025-03-09,Ethan Johnson,ethan.johnson138@shopper.org,(341) 575-7766,4532-8463-9956-9156,Electronics,East,Enterprise B2B,2,99.35,13.52,12.89,171.84
+ORD-50139,2024-07-13,Aarav Sharma,aarav.sharma139@shopper.org,(505) 602-5042,4532-9247-4247-4901,Electronics,North,Online,4,150.63,1.54,26.18,593.24
+ORD-50140,2024-03-16,Olivia Patel,olivia.patel140@shopper.org,(497) 636-7895,4532-8683-0359-8634,Furniture,South,Online,3,150.59,10.2,24.37,405.69
+ORD-50141,2024-07-19,Karthik Smith,karthik.smith141@shopper.org,(294) 515-4811,4532-3535-5000-7498,Electronics,East,Online,4,5050.68,5.74,909.2,19043.08
+ORD-50142,2024-05-13,Neha Kumar,neha.kumar142@shopper.org,(868) 753-9686,4532-5017-3014-7457,Furniture,West,Retail Store,5,82.16,10.34,21.78,368.32
+ORD-50143,2024-02-24,Vikram Kumar,vikram.kumar143@shopper.org,(635) 389-8168,4532-5729-2623-4433,Furniture,North,Retail Store,7,112.37,1.71,20.05,773.14
+ORD-50144,2024-06-09,Diana Anderson,diana.anderson144@shopper.org,(847) 518-7409,4532-3145-7861-0283,Apparel,North,Enterprise B2B,9,119.62,0.15,13.18,1074.97
+ORD-50145,2025-11-14,Lucas Iyer,lucas.iyer145@shopper.org,(266) 312-4324,4532-2440-1244-8844,Office Supplies,East,Enterprise B2B,6,49.65,12.87,20.21,259.56
+ORD-50146,2024-03-15,Hannah Sharma,hannah.sharma146@shopper.org,(518) 552-1750,4532-2584-2264-9213,Electronics,South,Enterprise B2B,2,88.59,6.59,14.91,165.5
+ORD-50147,2024-06-01,Sophia Jinkala,sophia.jinkala147@shopper.org,(416) 311-7767,4532-5530-0977-5534,Office Supplies,West,Retail Store,8,160.92,12.49,19.62,1126.57
+ORD-50148,2025-02-05,Isaac Miller,isaac.miller148@shopper.org,(827) 595-5565,4532-1180-9925-8575,Office Supplies,South,Retail Store,7,159.28,0.72,35.75,1106.93
+ORD-50149,2024-12-19,Hannah Miller,hannah.miller149@shopper.org,(861) 204-5157,4532-0592-0510-3596,Electronics,West,Online,4,44.13,7.19,16.66,163.83
+ORD-50150,2024-11-04,Diana Nair,diana.nair150@shopper.org,(239) 487-9713,4532-4295-7020-4768,Electronics,West,Enterprise B2B,4,162.58,11.82,21.08,573.45
+ORD-50151,2025-05-13,Aarav Jones,aarav.jones151@shopper.org,(879) 429-9739,4532-3886-7186-0524,Apparel,East,Enterprise B2B,7,132.84,8.47,11.45,851.12
+ORD-50152,2024-11-28,Olivia Taylor,olivia.taylor152@shopper.org,(383) 361-7702,4532-6021-2209-9346,Office Supplies,North,Enterprise B2B,7,100.69,14.81,13.27,600.44
+ORD-50153,2024-10-24,Charlie Miller,charlie.miller153@shopper.org,(710) 395-6803,4532-4010-9062-5525,Office Supplies,East,Online,4,124.58,0.03,31.88,498.17
+ORD-50154,2025-03-13,Neha Jinkala,neha.jinkala154@shopper.org,(618) 749-4349,4532-0049-2257-9660,Apparel,West,Retail Store,4,121.93,7.23,19.9,452.46
+ORD-50155,2025-05-05,Diana Miller,diana.miller155@shopper.org,(717) 381-5200,4532-6679-1372-5664,Electronics,South,Online,3,104.91,7.68,16.53,290.56
+ORD-50156,2025-10-30,Grace Anderson,grace.anderson156@shopper.org,(404) 703-4940,4532-0321-9181-6067,Office Supplies,West,Online,4,71.88,12.55,18.86,251.44
+ORD-50157,2024-05-16,Vikram Reddy,vikram.reddy157@shopper.org,(800) 246-8857,4532-8280-2387-9557,Furniture,South,Enterprise B2B,4,125.83,15.7,20.95,424.3
+ORD-50158,2024-03-21,Hannah Reddy,hannah.reddy158@shopper.org,(861) 453-4771,4532-7035-3159-1533,Office Supplies,West,Retail Store,4,121.66,9.75,26.34,439.19
+ORD-50159,2024-09-03,Maya Williams,maya.williams159@shopper.org,(485) 381-8415,4532-3779-2577-3146,Electronics,North,Online,3,150.86,0.0,14.28,452.58
+ORD-50160,2024-09-23,Alice Jinkala,alice.jinkala160@shopper.org,(447) 256-6295,4532-0514-6633-3111,Apparel,South,Online,5,75.23,6.13,18.99,353.09
+ORD-50161,2024-12-14,Sneha Brown,sneha.brown161@shopper.org,(485) 839-2063,4532-1977-7239-5839,Electronics,South,Enterprise B2B,3,94.33,3.86,30.76,272.07
+ORD-50162,2024-08-05,Liam Sharma,liam.sharma162@shopper.org,(714) 861-8687,4532-9929-4550-1671,Electronics,East,Retail Store,4,98.17,17.26,24.38,324.9
+ORD-50163,2025-03-22,Ananya Wilson,ananya.wilson163@shopper.org,(297) 501-9669,4532-6416-5296-8447,Apparel,North,Retail Store,10,135.42,8.64,15.64,1237.2
+ORD-50164,2024-04-05,Divya Smith,divya.smith164@shopper.org,(224) 390-3633,4532-9420-2895-0576,Office Supplies,East,Online,3,50.68,9.41,32.92,137.73
+ORD-50165,2024-05-22,Grace Nair,grace.nair165@shopper.org,(571) 762-1044,4532-3161-9549-7697,Furniture,West,Online,6,110.48,9.47,16.91,600.11
+ORD-50166,2025-09-17,Olivia Verma,olivia.verma166@shopper.org,(438) 495-9277,4532-2761-4604-4503,Office Supplies,East,Enterprise B2B,7,92.4,10.64,11.24,577.98
+ORD-50167,2024-06-03,Kavya Smith,kavya.smith167@shopper.org,(672) 268-6181,4532-9737-2877-0147,Apparel,South,Retail Store,3,42.4,17.85,15.52,104.49
+ORD-50168,2024-01-22,Siddharth Kumar,siddharth.kumar168@shopper.org,(525) 413-7804,4532-6242-4161-6123,Apparel,South,Online,163,126.73,85.17,16.91,3063.43
+ORD-50169,2025-02-14,Aarav Sharma,aarav.sharma169@shopper.org,(732) 884-1471,4532-5918-6474-4666,Furniture,South,Online,7,176.31,6.92,16.66,1148.77
+ORD-50170,2024-02-06,Kavya Davis,kavya.davis170@shopper.org,(514) 627-1478,4532-7043-7053-0715,Furniture,North,Online,138,15.0,78.79,8.58,439.05
+ORD-50171,2024-08-06,Priya Brown,priya.brown171@shopper.org,(837) 573-3933,4532-5973-4503-4841,Office Supplies,East,Enterprise B2B,7,124.69,6.51,21.66,816.01
+ORD-50172,2024-06-04,Aarav Jones,aarav.jones172@shopper.org,(862) 266-2297,4532-1597-4307-1998,Office Supplies,South,Enterprise B2B,4,128.14,12.04,6.08,450.85
+ORD-50173,2025-07-05,Lucas Patel,lucas.patel173@shopper.org,(827) 427-4319,4532-3474-2947-5043,Furniture,West,Enterprise B2B,5,50.88,7.51,20.28,235.29
+ORD-50174,2025-01-25,Liam Menon,liam.menon174@shopper.org,(461) 606-4862,4532-4995-5997-3345,Office Supplies,West,Enterprise B2B,4,62.9,9.74,6.44,227.09
+ORD-50175,2024-03-02,Siddharth Anderson,siddharth.anderson175@shopper.org,(447) 519-7358,4532-5031-7931-7898,Electronics,North,Retail Store,4,102.16,0.0,16.48,408.64
+ORD-50176,2024-06-11,Meera Wilson,meera.wilson176@shopper.org,(317) 633-7767,4532-1732-6080-3808,Electronics,South,Retail Store,5,182.65,1.6,12.11,898.64
+ORD-50177,2024-08-26,Kavya Kumar,kavya.kumar177@shopper.org,(542) 374-2053,4532-0159-5804-4106,Electronics,North,Online,4,90.51,6.23,8.8,339.48
+ORD-50178,2025-05-23,Divya Menon,divya.menon178@shopper.org,(793) 864-5796,4532-2942-8014-0458,Furniture,West,Online,7,126.5,8.96,9.37,806.16
+ORD-50179,2024-10-27,Charlie Brown,charlie.brown179@shopper.org,(611) 891-2852,4532-6560-5216-3001,Apparel,South,Enterprise B2B,5,148.85,14.06,17.38,639.61
+ORD-50180,2025-07-21,Priya Taylor,priya.taylor180@shopper.org,(661) 729-3469,4532-0842-0987-6146,Electronics,West,Retail Store,6,133.74,9.72,27.91,724.44
+ORD-50181,2024-09-14,Vikram Menon,vikram.menon181@shopper.org,(583) 380-1347,4532-1133-1420-1880,Furniture,South,Enterprise B2B,4,171.55,2.43,15.96,669.53
+ORD-50182,2025-07-18,Meera Menon,meera.menon182@shopper.org,(791) 672-8385,4532-6133-2306-8659,Electronics,West,Enterprise B2B,7,124.97,9.58,11.15,790.99
+ORD-50183,2025-07-31,Charlie Nair,charlie.nair183@shopper.org,(309) 719-8292,4532-0448-4574-5881,Office Supplies,North,Online,8,193.69,2.25,21.26,1514.66
+ORD-50184,2025-06-18,Diana Nair,diana.nair184@shopper.org,(684) 864-9746,4532-7213-1316-4360,Apparel,North,Retail Store,122,128.78,87.65,24.62,1940.33
+ORD-50185,2024-09-21,Diana Brown,diana.brown185@shopper.org,(258) 822-2557,4532-9858-8203-7634,Office Supplies,North,Online,5,147.0,16.06,28.34,616.96
+ORD-50186,2024-01-31,Karthik Iyer,karthik.iyer186@shopper.org,(545) 217-4715,4532-9820-1965-9943,Office Supplies,South,Enterprise B2B,4,61.56,3.53,26.91,237.55
+ORD-50187,2024-04-22,Olivia Nair,olivia.nair187@shopper.org,(259) 375-5211,4532-4092-3988-1719,Electronics,East,Retail Store,2,189.2,6.78,12.95,352.74
+ORD-50188,2024-08-23,Diana Jinkala,diana.jinkala188@shopper.org,(888) 315-3150,4532-1865-9672-3417,Furniture,South,Retail Store,6,56.07,7.43,24.16,311.42
+ORD-50189,2025-05-22,Alice Sharma,alice.sharma189@shopper.org,(532) 582-5592,4532-5920-4050-8165,Electronics,South,Online,7,1927.5,5.29,531.52,12778.75
+ORD-50190,2024-09-10,Neha Wilson,neha.wilson190@shopper.org,(801) 539-9720,4532-1788-4351-1380,Apparel,North,Enterprise B2B,6,160.28,6.78,29.12,896.48
+ORD-50191,2024-10-25,Julia Smith,julia.smith191@shopper.org,(637) 556-3803,4532-4545-9211-5891,Electronics,South,Enterprise B2B,6,98.87,11.48,17.61,525.12
+ORD-50192,2025-04-28,Ethan Menon,ethan.menon192@shopper.org,(348) 509-1194,4532-9055-1001-2528,Furniture,North,Enterprise B2B,149,116.98,74.17,25.8,4502.17
+ORD-50193,2025-07-03,Kavya Iyer,kavya.iyer193@shopper.org,(314) 723-8865,4532-1193-0750-3828,Electronics,North,Enterprise B2B,8,89.24,10.56,27.59,638.53
+ORD-50194,2024-08-18,Grace Jones,grace.jones194@shopper.org,(340) 888-6652,4532-0507-8239-4419,Electronics,North,Enterprise B2B,3,65.15,12.44,26.48,171.14
+ORD-50195,2024-04-02,Karthik Jones,karthik.jones195@shopper.org,(778) 751-7796,4532-1896-4567-7188,Furniture,West,Retail Store,6,5006.15,4.76,845.0,28607.14
+ORD-50196,2024-02-04,Hannah Gupta,hannah.gupta196@shopper.org,(272) 587-4897,4532-6412-2884-7034,Office Supplies,West,Online,4,145.11,9.44,12.37,525.65
+ORD-50197,2024-07-20,Isaac Nair,isaac.nair197@shopper.org,(459) 651-5323,4532-1682-4806-5603,Office Supplies,East,Enterprise B2B,6,134.11,13.61,16.47,695.15
+ORD-50198,2025-10-22,Bob Iyer,bob.iyer198@shopper.org,(256) 661-3545,4532-5612-0563-7135,Office Supplies,South,Retail Store,8,64.68,3.73,25.63,498.14
+ORD-50199,2024-10-27,Ethan Taylor,ethan.taylor199@shopper.org,(310) 488-5298,4532-5873-6568-3742,Electronics,East,Enterprise B2B,4,129.24,1.43,0.0,509.57
+ORD-50200,2024-10-17,Divya Verma,divya.verma200@shopper.org,(707) 635-2927,4532-3573-9427-0634,Apparel,North,Enterprise B2B,6,96.84,16.46,18.8,485.4
+ORD-50201,2025-10-11,Hannah Wilson,hannah.wilson201@shopper.org,(722) 246-5210,4532-6130-7832-8829,Furniture,West,Online,3,183.82,7.98,14.82,507.45
+ORD-50202,2025-10-03,Neha Iyer,neha.iyer202@shopper.org,(255) 515-7015,4532-4283-2603-4073,Electronics,West,Online,4,140.1,3.21,17.36,542.41
+ORD-50203,2025-10-19,Liam Verma,liam.verma203@shopper.org,(574) 700-8527,4532-5853-0747-0442,Apparel,East,Enterprise B2B,4,92.94,13.83,19.14,320.35
+ORD-50204,2024-01-19,Ethan Miller,ethan.miller204@shopper.org,(474) 353-9861,4532-0718-8402-1056,Apparel,West,Enterprise B2B,1,121.68,13.22,5.93,105.59
+ORD-50205,2024-07-31,Noah Iyer,noah.iyer205@shopper.org,(787) 816-6936,4532-1000-2308-1885,Electronics,West,Enterprise B2B,4,148.51,0.0,10.6,594.04
+ORD-50206,2025-02-16,Charlie Miller,charlie.miller206@shopper.org,(836) 498-3841,4532-8904-7032-7241,Office Supplies,South,Retail Store,5,69.28,6.46,26.85,324.02
+ORD-50207,2025-08-14,Meera Jinkala,meera.jinkala207@shopper.org,(451) 897-6141,4532-5027-7577-9303,Office Supplies,North,Online,3,107.02,7.56,8.31,296.79
+ORD-50208,2024-03-20,Liam Jones,liam.jones208@shopper.org,(642) 539-2532,4532-4928-0741-1051,Furniture,North,Retail Store,4,168.54,11.69,25.86,595.35
+ORD-50209,2025-04-07,Karthik Reddy,karthik.reddy209@shopper.org,(867) 268-7658,4532-5448-0714-5061,Furniture,South,Enterprise B2B,5,2818.97,14.09,699.97,12108.89
+ORD-50210,2024-06-29,Ethan Jinkala,ethan.jinkala210@shopper.org,(407) 764-1616,4532-5086-2537-8071,Apparel,West,Retail Store,10,147.69,8.42,25.12,1352.55
+ORD-50211,2024-06-21,Karthik Patel,karthik.patel211@shopper.org,(352) 521-4768,4532-9856-0695-5764,Apparel,South,Enterprise B2B,3,131.77,12.41,12.35,346.25
+ORD-50212,2025-01-27,Maya Menon,maya.menon212@shopper.org,(366) 872-5844,4532-6183-2412-3080,Office Supplies,East,Online,6,104.71,7.58,15.32,580.64
+ORD-50213,2024-08-15,Isaac Nair,isaac.nair213@shopper.org,(755) 295-9764,4532-5567-2088-7595,Electronics,South,Retail Store,5,86.09,6.94,24.98,400.58
+ORD-50214,2024-05-26,Maya Verma,maya.verma214@shopper.org,(733) 390-5912,4532-3835-5212-9149,Furniture,West,Online,187,95.12,95.48,9.05,803.99
+ORD-50215,2025-03-07,Julia Johnson,julia.johnson215@shopper.org,(266) 812-9234,4532-5861-2377-3100,Furniture,South,Retail Store,7,130.86,9.69,25.6,827.26
+ORD-50216,2024-06-19,Sneha Wilson,sneha.wilson216@shopper.org,(378) 375-1515,4532-7869-0980-9355,Office Supplies,North,Enterprise B2B,6,106.07,10.05,19.61,572.46
+ORD-50217,2024-07-29,Lucas Jinkala,lucas.jinkala217@shopper.org,(442) 437-4710,4532-1403-8288-1152,Office Supplies,South,Retail Store,10,64.52,12.31,11.47,565.78
+ORD-50218,2024-01-28,Neha Kumar,neha.kumar218@shopper.org,(547) 686-6839,4532-8716-7368-8654,Apparel,East,Online,6,118.24,6.62,32.9,662.48
+ORD-50219,2025-11-22,Liam Johnson,liam.johnson219@shopper.org,(282) 519-3359,4532-9976-0568-8767,Furniture,West,Retail Store,9,62.74,11.56,21.6,499.39
+ORD-50220,2025-05-24,Rohan Reddy,rohan.reddy220@shopper.org,(752) 290-4660,4532-3696-2387-3302,Electronics,West,Online,6,161.11,15.87,27.48,813.25
+ORD-50221,2025-03-24,Lucas Brown,lucas.brown221@shopper.org,(628) 757-5696,4532-3921-5650-5174,Apparel,North,Retail Store,3,76.33,18.58,5.44,186.44
+ORD-50222,2025-03-06,Kavya Nair,kavya.nair222@shopper.org,(347) 443-3707,4532-2568-0908-5647,Furniture,West,Online,7,112.85,22.32,20.28,613.63
+ORD-50223,2024-05-27,Alice Wilson,alice.wilson223@shopper.org,(201) 435-5374,4532-4768-1831-5336,Apparel,South,Retail Store,7,178.28,3.32,17.32,1206.53
+ORD-50224,2025-02-22,Arjun Williams,arjun.williams224@shopper.org,(257) 222-5849,4532-3160-2198-2052,Apparel,East,Enterprise B2B,6,157.7,8.27,18.82,867.95
+ORD-50225,2025-02-19,Lucas Verma,lucas.verma225@shopper.org,(570) 241-6197,4532-5841-2599-0657,Office Supplies,West,Online,3,53.61,0.89,11.85,159.4
+ORD-50226,2025-01-23,Bob Jones,bob.jones226@shopper.org,(357) 406-3257,4532-1043-9498-7985,Electronics,West,Online,5,160.18,9.32,18.13,726.26
+ORD-50227,2025-05-04,Lucas Miller,lucas.miller227@shopper.org,(862) 517-2795,4532-9935-1289-9498,Furniture,West,Retail Store,3,138.08,6.07,19.49,389.1
+ORD-50228,2025-08-18,Noah Nair,noah.nair228@shopper.org,(441) 873-5324,4532-9721-0176-4669,Furniture,South,Online,2,73.65,9.54,16.16,133.25
+ORD-50229,2025-01-08,Sophia Menon,sophia.menon229@shopper.org,(858) 874-9083,4532-7050-9790-4281,Furniture,East,Enterprise B2B,4,153.98,2.07,29.96,603.17
+ORD-50230,2024-09-08,Karthik Jones,karthik.jones230@shopper.org,(253) 655-5945,4532-8057-2732-9162,Apparel,East,Enterprise B2B,6,156.56,3.58,23.32,905.73
+ORD-50231,2025-01-08,Priya Nair,priya.nair231@shopper.org,(804) 507-6224,4532-2935-2736-4392,Office Supplies,South,Enterprise B2B,4,22.56,9.94,14.97,81.27
+ORD-50232,2024-10-15,Priya Sharma,priya.sharma232@shopper.org,(885) 381-4175,4532-8009-1276-3739,Apparel,North,Retail Store,4,149.47,9.69,18.68,539.95
+ORD-50233,2025-02-15,Maya Williams,maya.williams233@shopper.org,(547) 260-1710,4532-1074-8988-0353,Furniture,West,Enterprise B2B,5,172.2,8.23,19.72,790.14
+ORD-50234,2025-02-11,Ananya Menon,ananya.menon234@shopper.org,(593) 247-3950,4532-6051-8733-1645,Office Supplies,South,Retail Store,5,121.52,2.54,27.9,592.17
+ORD-50235,2024-07-06,Grace Johnson,grace.johnson235@shopper.org,(208) 607-6279,4532-3752-4838-9442,Office Supplies,West,Enterprise B2B,4,140.43,13.82,19.11,484.09
+ORD-50236,2025-03-03,Maya Patel,maya.patel236@shopper.org,(436) 595-6645,4532-1799-8981-4125,Office Supplies,North,Enterprise B2B,3,206.61,10.33,22.47,555.8
+ORD-50237,2024-03-27,Siddharth Johnson,siddharth.johnson237@shopper.org,(402) 806-4088,4532-3797-6521-5147,Apparel,North,Enterprise B2B,4,110.3,13.33,13.65,382.39
+ORD-50238,2025-10-11,Julia Patel,julia.patel238@shopper.org,(381) 204-1904,4532-4877-6771-8701,Office Supplies,North,Enterprise B2B,4,85.84,7.95,37.94,316.06
+ORD-50239,2025-07-01,Vikram Jinkala,vikram.jinkala239@shopper.org,(734) 560-5750,4532-5172-5169-8645,Furniture,East,Enterprise B2B,7,149.9,8.26,5.17,962.63
+ORD-50240,2024-02-21,Noah Jinkala,noah.jinkala240@shopper.org,(895) 639-1591,4532-2500-7376-5547,Electronics,North,Online,5,217.25,4.49,6.28,1037.48
+ORD-50241,2025-02-26,Vikram Reddy,vikram.reddy241@shopper.org,(336) 498-3001,4532-9156-7812-5368,Office Supplies,North,Online,6,101.87,12.01,18.98,537.81
+ORD-50242,2025-02-25,Hannah Williams,hannah.williams242@shopper.org,(890) 352-2305,4532-1575-9585-1830,Furniture,South,Retail Store,8,76.47,1.87,23.91,600.32
+ORD-50243,2025-10-10,Fiona Johnson,fiona.johnson243@shopper.org,(775) 690-4820,4532-1206-6158-3604,Office Supplies,West,Online,4,133.13,6.37,26.88,498.6
+ORD-50244,2024-07-02,Divya Sharma,divya.sharma244@shopper.org,(392) 611-7869,4532-1332-0949-6221,Furniture,North,Retail Store,6,109.96,4.16,22.03,632.31
+ORD-50245,2024-06-28,Maya Jinkala,maya.jinkala245@shopper.org,(254) 251-7890,4532-9305-8759-3879,Electronics,South,Retail Store,3,144.41,9.93,20.85,390.21
+ORD-50246,2024-09-21,Nikhil Iyer,nikhil.iyer246@shopper.org,(460) 544-3139,4532-5447-7008-2192,Furniture,North,Retail Store,5,59.04,7.83,9.85,272.09
+ORD-50247,2025-03-18,Charlie Jinkala,charlie.jinkala247@shopper.org,(831) 661-9249,4532-4217-0163-3346,Apparel,North,Retail Store,5,135.57,11.03,23.02,603.08
+ORD-50248,2024-11-23,Arjun Johnson,arjun.johnson248@shopper.org,(434) 593-4313,4532-7222-4520-2773,Apparel,North,Retail Store,6,111.94,13.98,28.09,577.74
+ORD-50249,2024-03-08,Sneha Taylor,sneha.taylor249@shopper.org,(318) 318-5826,4532-5317-7320-3222,Apparel,North,Enterprise B2B,6,112.79,3.75,13.88,651.36
+ORD-50250,2024-06-05,Ananya Menon,ananya.menon250@shopper.org,(485) 419-8683,4532-1914-5118-1461,Apparel,West,Online,5,135.58,9.8,25.38,611.47
+ORD-50251,2024-01-18,Aarav Jones,aarav.jones251@shopper.org,(808) 736-3337,4532-0440-1621-8312,Electronics,West,Enterprise B2B,3,111.86,13.37,18.67,290.71
+ORD-50252,2025-02-05,Julia Williams,julia.williams252@shopper.org,(494) 350-4441,4532-6366-7971-6043,Furniture,North,Enterprise B2B,1,113.99,2.18,16.19,111.51
+ORD-50253,2025-08-27,Arjun Brown,arjun.brown253@shopper.org,(778) 448-3368,4532-5931-8936-1812,Apparel,West,Online,6,114.16,14.16,23.98,587.97
+ORD-50254,2025-05-24,Maya Jinkala,maya.jinkala254@shopper.org,(311) 791-3751,4532-8529-6826-4179,Office Supplies,South,Retail Store,5,100.03,9.07,17.65,454.79
+ORD-50255,2025-04-05,Grace Miller,grace.miller255@shopper.org,(385) 280-6126,4532-0034-6196-0786,Electronics,South,Enterprise B2B,4,80.03,3.66,22.93,308.4
+ORD-50256,2024-07-19,Ethan Verma,ethan.verma256@shopper.org,(423) 305-5336,4532-6156-5396-8234,Apparel,West,Enterprise B2B,212,123.75,80.18,10.55,5199.78
+ORD-50257,2025-09-22,Olivia Anderson,olivia.anderson257@shopper.org,(518) 721-1809,4532-7177-2519-4680,Office Supplies,East,Retail Store,5,168.78,10.35,34.95,756.56
+ORD-50258,2024-01-15,Olivia Miller,olivia.miller258@shopper.org,(426) 470-2965,4532-6046-4484-0306,Furniture,East,Online,4,78.24,7.57,23.23,289.27
+ORD-50259,2024-03-03,Bob Jinkala,bob.jinkala259@shopper.org,(693) 445-9181,4532-2675-0625-6621,Office Supplies,East,Online,6,170.6,16.45,27.64,855.22
+ORD-50260,2025-03-23,Ethan Taylor,ethan.taylor260@shopper.org,(553) 248-2758,4532-2727-3947-5428,Furniture,South,Online,4,113.36,11.06,16.38,403.29
+ORD-50261,2024-01-18,Divya Johnson,divya.johnson261@shopper.org,(621) 477-8526,4532-9620-2909-6658,Apparel,South,Online,6,82.2,10.41,30.08,441.86
+ORD-50262,2024-03-29,Divya Jinkala,divya.jinkala262@shopper.org,(588) 478-4413,4532-1855-8797-9103,Apparel,West,Retail Store,5,160.6,3.13,28.59,777.87
+ORD-50263,2024-06-25,Maya Smith,maya.smith263@shopper.org,(431) 521-9685,4532-7237-9693-6264,Apparel,West,Retail Store,7,123.04,8.34,21.97,789.45
+ORD-50264,2024-04-29,Diana Williams,diana.williams264@shopper.org,(877) 311-5725,4532-0873-9028-6736,Furniture,South,Enterprise B2B,1,103.07,3.14,31.42,99.83
+ORD-50265,2025-09-23,Neha Anderson,neha.anderson265@shopper.org,(302) 366-7144,4532-3680-2902-7802,Electronics,South,Online,4,114.91,12.56,32.11,401.91
+ORD-50266,2024-08-29,Grace Reddy,grace.reddy266@shopper.org,(806) 485-5900,4532-5807-9004-0612,Furniture,South,Retail Store,3,112.52,11.55,9.37,298.57
+ORD-50267,2024-02-20,Priya Menon,priya.menon267@shopper.org,(871) 771-4768,4532-6590-2912-9733,Furniture,North,Retail Store,4,112.78,10.05,23.04,405.78
+ORD-50268,2025-11-08,Arjun Reddy,arjun.reddy268@shopper.org,(699) 678-4259,4532-3568-5564-9674,Furniture,North,Enterprise B2B,111,195.1,82.99,12.58,3683.7
+ORD-50269,2025-11-27,Rohan Jinkala,rohan.jinkala269@shopper.org,(760) 350-3047,4532-5482-2493-4296,Office Supplies,South,Online,3,96.09,0.0,35.88,288.27
+ORD-50270,2024-10-21,Liam Jinkala,liam.jinkala270@shopper.org,(370) 550-3554,4532-3089-8076-3557,Office Supplies,East,Retail Store,4,122.08,9.57,26.03,441.59
+ORD-50271,2024-02-28,Ethan Kumar,ethan.kumar271@shopper.org,(249) 832-7683,4532-9841-8214-5957,Electronics,East,Enterprise B2B,5,129.9,10.61,28.73,580.59
+ORD-50272,2024-07-14,Nikhil Kumar,nikhil.kumar272@shopper.org,(864) 520-8089,4532-6859-0023-8103,Office Supplies,East,Enterprise B2B,3,95.33,9.63,21.75,258.45
+ORD-50273,2024-09-16,Bob Anderson,bob.anderson273@shopper.org,(721) 646-7235,4532-4866-9274-4840,Apparel,South,Retail Store,4,99.57,6.7,13.12,371.6
+ORD-50274,2025-07-29,Isaac Reddy,isaac.reddy274@shopper.org,(282) 594-6381,4532-2208-5730-3237,Electronics,West,Retail Store,9,116.53,4.29,16.46,1003.78
+ORD-50275,2025-04-26,Isaac Iyer,isaac.iyer275@shopper.org,(282) 769-8684,4532-4731-3227-7011,Apparel,East,Online,3,79.15,9.7,21.31,214.42
+ORD-50276,2025-09-06,Priya Reddy,priya.reddy276@shopper.org,(518) 687-7313,4532-8644-6488-8187,Apparel,South,Retail Store,3,101.46,0.0,12.52,304.38
+ORD-50277,2024-12-17,Diana Jinkala,diana.jinkala277@shopper.org,(629) 281-3507,4532-6352-3455-1598,Electronics,East,Online,6,119.08,6.19,18.1,670.25
+ORD-50278,2024-10-27,Bob Brown,bob.brown278@shopper.org,(584) 758-3361,4532-6979-1437-6969,Office Supplies,West,Online,6,106.14,10.31,5.07,571.18
+ORD-50279,2024-10-07,Ethan Brown,ethan.brown279@shopper.org,(627) 432-9602,4532-1607-4538-3043,Furniture,East,Enterprise B2B,6,123.52,0.0,21.03,741.12
+ORD-50280,2025-05-12,Sophia Smith,sophia.smith280@shopper.org,(337) 547-5479,4532-3287-5699-5738,Apparel,West,Retail Store,7,75.63,10.0,19.7,476.47
+ORD-50281,2025-01-02,Divya Miller,divya.miller281@shopper.org,(785) 256-4507,4532-1439-7244-5057,Apparel,South,Enterprise B2B,7,156.32,12.27,29.91,959.98
+ORD-50282,2024-08-04,Sophia Nair,sophia.nair282@shopper.org,(529) 452-6080,4532-5570-7003-1925,Furniture,North,Enterprise B2B,4,184.46,7.31,21.68,683.9
+ORD-50283,2025-05-19,Ethan Nair,ethan.nair283@shopper.org,(559) 705-4315,4532-6939-3363-4454,Electronics,West,Enterprise B2B,3,35.35,6.45,9.86,99.21
+ORD-50284,2024-06-18,Meera Wilson,meera.wilson284@shopper.org,(365) 246-9926,4532-1280-5914-9250,Apparel,North,Online,3,71.29,0.63,21.13,212.52
+ORD-50285,2025-08-14,Olivia Davis,olivia.davis285@shopper.org,(670) 202-2854,4532-3488-3365-7937,Furniture,West,Enterprise B2B,2,41.53,14.83,13.37,70.74
+ORD-50286,2025-03-24,Olivia Smith,olivia.smith286@shopper.org,(851) 576-2538,4532-5814-3230-4101,Furniture,South,Enterprise B2B,7,43.84,9.66,29.65,277.24
+ORD-50287,2025-03-06,Maya Taylor,maya.taylor287@shopper.org,(866) 717-7128,4532-6104-9956-8462,Furniture,West,Retail Store,3,99.01,10.39,11.63,266.17
+ORD-50288,2024-03-25,Lucas Verma,lucas.verma288@shopper.org,(298) 614-5312,4532-3272-9288-9884,Office Supplies,East,Retail Store,6,160.68,11.35,11.19,854.66
+ORD-50289,2025-08-27,Aarav Menon,aarav.menon289@shopper.org,(245) 733-3079,4532-6908-0624-1599,Electronics,East,Online,6,132.32,7.64,20.81,733.26
+ORD-50290,2024-04-07,Kavya Anderson,kavya.anderson290@shopper.org,(318) 281-7322,4532-2689-5780-5080,Office Supplies,South,Online,5,117.83,17.73,20.84,484.69
+ORD-50291,2025-11-26,Bob Davis,bob.davis291@shopper.org,(520) 245-4855,4532-6078-0498-3956,Electronics,West,Enterprise B2B,5,102.27,6.39,19.15,478.67
+ORD-50292,2024-03-24,Kavya Iyer,kavya.iyer292@shopper.org,(815) 690-4552,4532-8843-6824-1408,Furniture,East,Retail Store,5,75.37,12.0,16.08,331.63
+ORD-50293,2024-09-20,Vikram Brown,vikram.brown293@shopper.org,(699) 553-8770,4532-6072-0975-8979,Furniture,West,Enterprise B2B,4,82.05,11.11,22.32,291.74
+ORD-50294,2025-04-09,Kavya Verma,kavya.verma294@shopper.org,(459) 539-2049,4532-3737-0984-6463,Furniture,South,Retail Store,3,108.74,7.42,14.99,302.01
+ORD-50295,2024-08-30,Kavya Taylor,kavya.taylor295@shopper.org,(648) 276-2693,4532-6601-7691-6716,Electronics,West,Enterprise B2B,3,221.92,12.53,20.02,582.34
+ORD-50296,2024-01-28,Neha Menon,neha.menon296@shopper.org,(367) 812-5527,4532-3978-9157-7362,Apparel,South,Retail Store,4,98.06,8.43,27.16,359.17
+ORD-50297,2025-10-19,Bob Patel,bob.patel297@shopper.org,(224) 345-9243,4532-3572-8255-7662,Apparel,South,Retail Store,6,167.94,0.08,17.88,1006.83
+ORD-50298,2025-07-26,Julia Anderson,julia.anderson298@shopper.org,(278) 288-3426,4532-6569-1508-1085,Office Supplies,East,Enterprise B2B,6,34.08,9.27,18.94,185.52
+ORD-50299,2025-01-29,Sophia Wilson,sophia.wilson299@shopper.org,(497) 891-6080,4532-8306-4780-0076,Office Supplies,East,Retail Store,4,105.96,11.41,6.79,375.48
+ORD-50300,2024-08-24,Neha Wilson,neha.wilson300@shopper.org,(671) 406-5500,4532-5751-9604-5553,Apparel,North,Retail Store,6,185.13,7.65,16.2,1025.81
+ORD-50301,2025-01-03,Aarav Miller,aarav.miller301@shopper.org,(406) 634-8004,4532-2585-4256-1629,Electronics,West,Enterprise B2B,6,121.85,10.87,8.34,651.63
+ORD-50302,2024-07-29,Alice Miller,alice.miller302@shopper.org,(490) 826-2040,4532-3145-6483-5167,Furniture,East,Online,4,88.51,13.6,1.34,305.89
+ORD-50303,2024-01-02,Kavya Anderson,kavya.anderson303@shopper.org,(792) 598-8112,4532-6900-9671-2309,Apparel,East,Enterprise B2B,2,82.85,17.2,15.84,137.2
+ORD-50304,2025-08-09,Noah Wilson,noah.wilson304@shopper.org,(654) 845-9835,4532-5941-7207-9460,Office Supplies,North,Online,6,114.57,11.26,9.68,610.02
+ORD-50305,2024-07-25,Maya Patel,maya.patel305@shopper.org,(788) 551-1835,4532-1758-2840-6214,Apparel,West,Retail Store,5,133.64,7.12,18.34,620.62
+ORD-50306,2025-04-10,Meera Nair,meera.nair306@shopper.org,(647) 378-8443,4532-1504-3626-7068,Furniture,North,Retail Store,2,56.99,12.17,11.74,100.11
+ORD-50307,2025-05-05,Grace Verma,grace.verma307@shopper.org,(718) 472-5036,4532-1096-5966-2348,Electronics,South,Enterprise B2B,3,81.34,8.3,15.69,223.77
+ORD-50308,2024-11-22,Siddharth Sharma,siddharth.sharma308@shopper.org,(599) 345-6264,4532-6003-9571-9228,Furniture,South,Enterprise B2B,9,153.3,4.81,18.53,1313.34
+ORD-50309,2025-02-06,Alice Patel,alice.patel309@shopper.org,(688) 725-1125,4532-2471-4058-8241,Apparel,East,Enterprise B2B,4,152.4,9.63,28.67,550.9
+ORD-50310,2024-07-12,Divya Gupta,divya.gupta310@shopper.org,(678) 839-3938,4532-6274-1572-0373,Office Supplies,West,Enterprise B2B,2,62.71,12.4,13.23,109.87
+ORD-50311,2024-02-19,Divya Johnson,divya.johnson311@shopper.org,(435) 326-6017,4532-6931-4459-2277,Office Supplies,North,Retail Store,5,90.67,14.28,15.55,388.61
+ORD-50312,2025-02-14,Karthik Reddy,karthik.reddy312@shopper.org,(520) 340-8129,4532-7834-1865-2962,Office Supplies,East,Enterprise B2B,4,181.32,8.26,15.48,665.37
+ORD-50313,2024-05-30,Diana Jinkala,diana.jinkala313@shopper.org,(358) 448-8304,4532-1555-7333-7657,Electronics,East,Online,3,92.89,15.26,22.8,236.14
+ORD-50314,2024-02-13,Bob Kumar,bob.kumar314@shopper.org,(427) 609-7769,4532-9303-2443-5897,Apparel,West,Enterprise B2B,3,94.99,5.22,27.75,270.09
+ORD-50315,2024-02-06,Hannah Kumar,hannah.kumar315@shopper.org,(644) 234-4980,4532-0874-7029-0616,Furniture,North,Enterprise B2B,4,111.9,0.76,5.24,444.2
+ORD-50316,2024-05-23,Noah Nair,noah.nair316@shopper.org,(763) 496-2185,4532-0123-9425-5842,Electronics,East,Enterprise B2B,4,161.53,11.37,19.12,572.66
+ORD-50317,2025-02-16,Priya Reddy,priya.reddy317@shopper.org,(217) 883-2969,4532-7372-0593-7424,Electronics,South,Retail Store,4,68.29,6.47,20.14,255.49
+ORD-50318,2025-11-29,Liam Sharma,liam.sharma318@shopper.org,(822) 576-4745,4532-3803-5151-0073,Furniture,South,Online,5,179.87,7.9,20.61,828.3
+ORD-50319,2025-11-27,Kavya Davis,kavya.davis319@shopper.org,(884) 551-5388,4532-5340-9810-1840,Office Supplies,South,Enterprise B2B,4,15.0,6.52,16.57,56.09
+ORD-50320,2024-07-15,Bob Johnson,bob.johnson320@shopper.org,(872) 861-5964,4532-5267-4215-1007,Electronics,West,Retail Store,2,138.04,5.91,21.13,259.76
+ORD-50321,2025-01-31,Hannah Kumar,hannah.kumar321@shopper.org,(482) 622-1746,4532-2854-7632-4526,Office Supplies,East,Online,4,111.79,11.57,15.52,395.42
+ORD-50322,2025-03-06,Sophia Verma,sophia.verma322@shopper.org,(537) 838-9578,4532-2534-3930-1346,Electronics,North,Online,6,77.04,10.08,14.02,415.65
+ORD-50323,2024-12-07,Olivia Jones,olivia.jones323@shopper.org,(361) 204-8511,4532-4490-5940-6338,Electronics,South,Online,4,5363.25,19.32,366.76,17308.28
+ORD-50324,2024-04-22,Meera Gupta,meera.gupta324@shopper.org,(726) 229-9815,4532-5517-6760-3047,Apparel,West,Enterprise B2B,7,107.71,3.93,25.87,724.34
+ORD-50325,2025-11-20,Rohan Jinkala,rohan.jinkala325@shopper.org,(863) 713-1006,4532-4406-6015-4615,Furniture,South,Retail Store,1,101.8,2.67,3.62,99.08
+ORD-50326,2024-07-14,Hannah Johnson,hannah.johnson326@shopper.org,(814) 592-3056,4532-1705-4792-8812,Electronics,North,Retail Store,6,70.66,8.34,21.87,388.6
+ORD-50327,2024-09-24,Meera Taylor,meera.taylor327@shopper.org,(884) 518-3815,4532-1903-7606-5494,Apparel,West,Enterprise B2B,4,69.8,2.1,21.45,273.34
+ORD-50328,2024-12-14,Neha Williams,neha.williams328@shopper.org,(202) 649-5147,4532-3295-1373-0004,Furniture,West,Online,4,167.96,9.36,17.0,608.96
+ORD-50329,2025-04-27,Alice Jinkala,alice.jinkala329@shopper.org,(747) 621-8519,4532-1504-3960-1339,Office Supplies,South,Online,5,161.71,11.22,12.63,717.83
+ORD-50330,2025-04-06,Alice Wilson,alice.wilson330@shopper.org,(725) 637-2981,4532-3232-5592-9486,Office Supplies,East,Online,2,160.19,2.04,7.86,313.84
+ORD-50331,2025-07-19,Ethan Sharma,ethan.sharma331@shopper.org,(601) 295-3619,4532-3859-6188-8397,Office Supplies,West,Enterprise B2B,6,67.03,4.17,17.89,385.41
+ORD-50332,2024-06-08,Siddharth Davis,siddharth.davis332@shopper.org,(513) 659-8105,4532-3345-0916-1966,Furniture,West,Retail Store,5,93.65,11.43,11.01,414.73
+ORD-50333,2025-05-19,Noah Miller,noah.miller333@shopper.org,(213) 683-9032,4532-0774-4057-7002,Electronics,West,Online,10,44.78,20.57,22.26,355.69
+ORD-50334,2025-08-11,Siddharth Brown,siddharth.brown334@shopper.org,(407) 315-3186,4532-8409-7982-3570,Furniture,North,Retail Store,3,142.32,7.64,14.67,394.34
+ORD-50335,2025-03-07,Kavya Jinkala,kavya.jinkala335@shopper.org,(528) 314-9192,4532-1415-2997-6319,Office Supplies,East,Retail Store,5,130.56,11.38,17.03,578.51
+ORD-50336,2024-10-05,Divya Gupta,divya.gupta336@shopper.org,(622) 425-1173,4532-7441-0730-8571,Office Supplies,North,Online,3,105.48,2.25,28.75,309.32
+ORD-50337,2025-04-16,Fiona Nair,fiona.nair337@shopper.org,(352) 842-1915,4532-5274-3177-9413,Electronics,South,Retail Store,9,123.13,11.38,26.96,982.06
+ORD-50338,2024-07-06,Alice Menon,alice.menon338@shopper.org,(497) 766-9023,4532-6041-0700-9365,Electronics,North,Online,7,51.38,2.9,15.24,349.23
+ORD-50339,2025-01-10,Olivia Menon,olivia.menon339@shopper.org,(691) 376-2883,4532-6964-9648-2815,Electronics,South,Retail Store,5,112.85,3.98,31.32,541.79
+ORD-50340,2025-11-08,Olivia Reddy,olivia.reddy340@shopper.org,(462) 249-5848,4532-2054-9895-0280,Apparel,East,Retail Store,3,134.08,6.2,27.94,377.3
+ORD-50341,2024-05-11,Rohan Patel,rohan.patel341@shopper.org,(201) 359-2045,4532-2271-4037-2515,Apparel,North,Enterprise B2B,5,166.06,13.84,23.93,715.39
+ORD-50342,2025-03-13,Siddharth Iyer,siddharth.iyer342@shopper.org,(879) 277-5834,4532-0079-6688-3187,Furniture,East,Retail Store,6,201.27,10.44,21.15,1081.54
+ORD-50343,2024-07-19,Karthik Smith,karthik.smith343@shopper.org,(297) 487-3225,4532-7355-2802-6636,Furniture,South,Retail Store,4,122.07,18.09,10.66,399.95
+ORD-50344,2024-06-15,Ananya Jones,ananya.jones344@shopper.org,(635) 639-1012,4532-5603-2917-3365,Furniture,North,Retail Store,8,147.94,4.31,8.39,1132.51
+ORD-50345,2025-01-18,Lucas Taylor,lucas.taylor345@shopper.org,(815) 362-3373,4532-5358-1443-2211,Electronics,West,Online,3,145.63,9.46,18.37,395.56
+ORD-50346,2024-06-08,Alice Iyer,alice.iyer346@shopper.org,(236) 877-8132,4532-2904-2867-5256,Apparel,North,Retail Store,4,116.49,12.76,28.62,406.5
+ORD-50347,2025-08-02,Priya Reddy,priya.reddy347@shopper.org,(416) 418-7388,4532-1377-9369-8969,Electronics,South,Enterprise B2B,7,4672.27,7.19,895.31,30354.34
+ORD-50348,2024-08-25,Meera Jones,meera.jones348@shopper.org,(458) 506-7462,4532-6622-4062-1959,Furniture,West,Online,174,80.21,78.52,37.13,2997.86
+ORD-50349,2024-11-28,Sneha Anderson,sneha.anderson349@shopper.org,(711) 228-5306,4532-6902-1546-2232,Electronics,East,Retail Store,4,152.78,9.33,3.87,554.1
+ORD-50350,2025-06-02,Diana Williams,diana.williams350@shopper.org,(600) 884-1990,4532-3556-3671-3445,Apparel,North,Online,3,67.62,11.44,15.26,179.65
+ORD-50351,2024-02-06,Lucas Nair,lucas.nair351@shopper.org,(299) 772-9901,4532-9673-1134-0946,Furniture,West,Enterprise B2B,4,127.7,7.69,1.76,471.52
+ORD-50352,2025-04-20,Vikram Miller,vikram.miller352@shopper.org,(800) 383-6810,4532-2712-8136-6746,Furniture,South,Online,7,130.55,9.4,11.98,827.95
+ORD-50353,2024-09-12,Julia Williams,julia.williams353@shopper.org,(223) 343-5884,4532-2300-4686-0146,Apparel,East,Enterprise B2B,6,189.2,0.0,21.19,1135.2
+ORD-50354,2025-03-20,Meera Brown,meera.brown354@shopper.org,(483) 350-1780,4532-9095-0053-7148,Office Supplies,West,Enterprise B2B,5,70.72,9.77,20.53,319.05
+ORD-50355,2024-09-28,Hannah Smith,hannah.smith355@shopper.org,(565) 741-9400,4532-5028-0978-8155,Furniture,East,Enterprise B2B,5,105.39,9.88,15.22,474.89
+ORD-50356,2024-02-12,Ananya Jones,ananya.jones356@shopper.org,(428) 679-1128,4532-9670-7029-4656,Office Supplies,South,Retail Store,8,167.57,11.28,20.32,1189.34
+ORD-50357,2024-10-18,Noah Iyer,noah.iyer357@shopper.org,(543) 515-2483,4532-2212-6182-5062,Office Supplies,North,Enterprise B2B,4,140.07,6.75,6.61,522.46
+ORD-50358,2025-05-23,Grace Gupta,grace.gupta358@shopper.org,(606) 438-4918,4532-7465-7723-2488,Furniture,North,Enterprise B2B,4,129.72,6.6,12.4,484.63
+ORD-50359,2024-07-14,Olivia Jones,olivia.jones359@shopper.org,(526) 401-7367,4532-8390-8944-4681,Electronics,South,Online,1,110.31,5.42,19.43,104.33
+ORD-50360,2024-06-02,Diana Jones,diana.jones360@shopper.org,(761) 582-4146,4532-3774-2151-6957,Furniture,West,Online,5,110.02,0.88,12.17,545.26
+ORD-50361,2025-01-01,Sneha Reddy,sneha.reddy361@shopper.org,(601) 542-8593,4532-4286-7055-8560,Office Supplies,West,Enterprise B2B,7,176.87,0.0,20.14,1238.09
+ORD-50362,2025-08-21,Hannah Gupta,hannah.gupta362@shopper.org,(487) 651-6292,4532-1469-2014-5729,Office Supplies,South,Enterprise B2B,2,88.15,0.0,11.63,176.3
+ORD-50363,2025-11-15,Bob Williams,bob.williams363@shopper.org,(647) 694-3660,4532-5184-5147-4050,Apparel,South,Enterprise B2B,5,64.48,11.13,15.43,286.52
+ORD-50364,2025-02-02,Diana Sharma,diana.sharma364@shopper.org,(851) 710-6909,4532-9556-3560-6506,Electronics,East,Retail Store,8,127.93,6.87,13.95,953.13
+ORD-50365,2024-11-03,Grace Davis,grace.davis365@shopper.org,(210) 389-2668,4532-2172-8672-1476,Electronics,West,Online,3,204.25,11.9,28.9,539.83
+ORD-50366,2024-12-19,Kavya Nair,kavya.nair366@shopper.org,(391) 256-7626,4532-0596-6861-1002,Apparel,West,Enterprise B2B,7,75.68,13.53,15.48,458.08
+ORD-50367,2024-03-07,Maya Sharma,maya.sharma367@shopper.org,(352) 463-2075,4532-8839-3704-7189,Electronics,South,Online,4,170.67,0.96,8.31,676.13
+ORD-50368,2025-04-11,Sneha Taylor,sneha.taylor368@shopper.org,(537) 330-6069,4532-3439-5443-4315,Electronics,North,Enterprise B2B,3,84.98,6.79,10.58,237.63
+ORD-50369,2025-05-01,Divya Williams,divya.williams369@shopper.org,(278) 522-6084,4532-4865-6495-6498,Office Supplies,North,Enterprise B2B,4,150.97,11.8,23.27,532.62
+ORD-50370,2024-04-12,Hannah Menon,hannah.menon370@shopper.org,(273) 564-3985,4532-6346-9132-9432,Office Supplies,South,Enterprise B2B,5,64.34,10.14,10.61,289.08
+ORD-50371,2025-07-31,Rohan Menon,rohan.menon371@shopper.org,(295) 259-9995,4532-3882-5071-9513,Apparel,West,Enterprise B2B,4,141.17,7.98,12.7,519.62
+ORD-50372,2025-02-28,Vikram Anderson,vikram.anderson372@shopper.org,(683) 834-6342,4532-9831-2200-0868,Office Supplies,North,Retail Store,6,121.04,14.88,17.58,618.18
+ORD-50373,2024-12-17,Diana Wilson,diana.wilson373@shopper.org,(542) 264-6222,4532-4024-0006-8950,Furniture,North,Online,5,168.87,16.59,27.62,704.27
+ORD-50374,2025-09-20,Alice Wilson,alice.wilson374@shopper.org,(506) 846-5454,4532-6975-8593-1332,Apparel,West,Online,3,103.81,8.15,9.69,286.05
+ORD-50375,2024-11-15,Karthik Reddy,karthik.reddy375@shopper.org,(739) 419-2334,4532-1424-0611-9502,Furniture,East,Online,4,207.47,12.66,14.05,724.82
+ORD-50376,2025-09-18,Priya Patel,priya.patel376@shopper.org,(543) 530-1545,4532-7875-8236-5194,Apparel,West,Enterprise B2B,7,157.02,11.7,16.62,970.54
+ORD-50377,2024-05-07,Charlie Jinkala,charlie.jinkala377@shopper.org,(204) 609-6463,4532-0974-0350-5048,Electronics,East,Enterprise B2B,6,85.24,8.65,19.83,467.2
+ORD-50378,2024-01-15,Ethan Brown,ethan.brown378@shopper.org,(781) 375-5156,4532-6648-5841-6052,Electronics,West,Online,3,149.23,0.56,17.38,445.18
+ORD-50379,2024-11-27,Aarav Verma,aarav.verma379@shopper.org,(797) 420-2678,4532-0650-4930-1858,Furniture,South,Retail Store,7,155.02,9.01,9.72,987.37
+ORD-50380,2025-06-15,Isaac Jones,isaac.jones380@shopper.org,(629) 207-1079,4532-1045-6290-0356,Furniture,West,Retail Store,2,111.29,7.84,10.53,205.13
+ORD-50381,2024-07-09,Lucas Jones,lucas.jones381@shopper.org,(326) 519-4122,4532-4498-3514-7495,Electronics,West,Retail Store,5,146.11,9.79,5.55,659.03
+ORD-50382,2025-10-16,Olivia Brown,olivia.brown382@shopper.org,(599) 787-1462,4532-1710-1083-0063,Electronics,North,Online,3,165.33,19.07,17.51,401.4
+ORD-50383,2025-06-07,Priya Davis,priya.davis383@shopper.org,(888) 227-5354,4532-2994-8321-1337,Electronics,South,Enterprise B2B,6,135.29,6.98,20.69,755.08
+ORD-50384,2024-09-30,Diana Davis,diana.davis384@shopper.org,(386) 492-3603,4532-1623-2552-0028,Apparel,West,Retail Store,6,100.97,8.14,21.4,556.51
+ORD-50385,2024-04-24,Sophia Taylor,sophia.taylor385@shopper.org,(204) 701-9140,4532-5144-9100-4858,Electronics,West,Enterprise B2B,12,77.52,9.31,29.5,843.63
+ORD-50386,2025-11-04,Arjun Patel,arjun.patel386@shopper.org,(570) 318-5651,4532-5088-8823-1983,Apparel,North,Retail Store,5,114.57,4.97,7.74,544.38
+ORD-50387,2025-09-09,Priya Menon,priya.menon387@shopper.org,(349) 726-8769,4532-7524-4871-0538,Office Supplies,West,Enterprise B2B,7,131.26,0.0,30.16,918.82
+ORD-50388,2024-07-19,Aarav Williams,aarav.williams388@shopper.org,(399) 298-3681,4532-4646-7585-0611,Furniture,East,Retail Store,6,100.72,12.65,15.08,527.87
+ORD-50389,2025-01-31,Maya Williams,maya.williams389@shopper.org,(856) 210-4823,4532-5400-6607-5221,Furniture,North,Enterprise B2B,7,166.62,15.99,24.38,979.84
+ORD-50390,2024-09-21,Bob Miller,bob.miller390@shopper.org,(791) 825-9544,4532-7592-3406-4376,Apparel,North,Online,6,85.62,9.15,10.77,466.71
+ORD-50391,2024-02-22,Noah Nair,noah.nair391@shopper.org,(219) 524-4121,4532-3864-5783-0117,Apparel,South,Retail Store,6,190.5,26.03,14.28,845.48
+ORD-50392,2025-08-18,Aarav Davis,aarav.davis392@shopper.org,(833) 517-3648,4532-8983-0329-2680,Electronics,East,Retail Store,3,66.86,12.07,17.68,176.37
+ORD-50393,2024-04-06,Alice Kumar,alice.kumar393@shopper.org,(470) 677-7088,4532-3366-6772-9575,Electronics,West,Online,4,111.3,5.87,18.15,419.07
+ORD-50394,2025-01-26,Charlie Sharma,charlie.sharma394@shopper.org,(650) 675-4752,4532-3922-8187-4479,Furniture,East,Retail Store,5,156.6,13.9,12.13,674.16
+ORD-50395,2025-06-11,Divya Verma,divya.verma395@shopper.org,(667) 587-7352,4532-1917-3796-6941,Furniture,East,Enterprise B2B,5,130.68,11.05,18.45,581.2
+ORD-50396,2024-06-28,Isaac Nair,isaac.nair396@shopper.org,(331) 476-4948,4532-5010-7278-4669,Electronics,North,Online,4,114.55,10.9,1.0,408.26
+ORD-50397,2024-12-20,Aarav Smith,aarav.smith397@shopper.org,(255) 400-8362,4532-7991-8383-6002,Electronics,West,Online,5,152.85,6.05,23.17,718.01
+ORD-50398,2024-10-19,Karthik Williams,karthik.williams398@shopper.org,(274) 278-4983,4532-5886-7514-9531,Apparel,West,Enterprise B2B,1,100.62,0.0,9.81,100.62
+ORD-50399,2024-03-26,Vikram Menon,vikram.menon399@shopper.org,(617) 786-3413,4532-5797-6261-6755,Apparel,South,Online,3,120.32,11.72,20.34,318.66
+ORD-50400,2025-04-06,Nikhil Kumar,nikhil.kumar400@shopper.org,(493) 466-9209,4532-9039-1759-5419,Electronics,South,Retail Store,5,160.65,11.73,11.46,709.03
+ORD-50401,2025-05-07,Nikhil Wilson,nikhil.wilson401@shopper.org,(301) 355-4525,4532-3871-5996-1010,Office Supplies,East,Enterprise B2B,6,2079.16,5.38,460.99,11803.81
+ORD-50402,2025-02-17,Julia Gupta,julia.gupta402@shopper.org,(264) 417-2638,4532-6222-5910-4297,Office Supplies,West,Online,7,88.74,4.11,13.97,595.65
+ORD-50403,2024-04-20,Vikram Kumar,vikram.kumar403@shopper.org,(529) 412-6151,4532-6452-8819-4054,Furniture,North,Enterprise B2B,3,108.31,0.0,35.3,324.93
+ORD-50404,2025-04-24,Rohan Wilson,rohan.wilson404@shopper.org,(614) 626-6405,4532-3515-7837-9139,Apparel,North,Retail Store,5,82.91,11.83,22.39,365.51
+ORD-50405,2025-06-23,Neha Kumar,neha.kumar405@shopper.org,(718) 703-2277,4532-2377-4138-8216,Office Supplies,South,Enterprise B2B,6,198.41,0.0,10.7,1190.46
+ORD-50406,2024-08-16,Divya Brown,divya.brown406@shopper.org,(778) 597-3056,4532-2630-8843-6012,Furniture,West,Enterprise B2B,6,154.48,15.66,12.64,781.73
+ORD-50407,2025-06-22,Charlie Nair,charlie.nair407@shopper.org,(315) 464-9637,4532-1791-1079-7751,Furniture,West,Online,6,104.33,9.74,38.73,565.01
+ORD-50408,2024-07-12,Grace Anderson,grace.anderson408@shopper.org,(309) 277-8565,4532-3052-8237-4356,Electronics,East,Retail Store,2,132.61,5.05,13.25,251.83
+ORD-50409,2024-08-13,Noah Brown,noah.brown409@shopper.org,(492) 273-1833,4532-6094-3542-3493,Furniture,South,Enterprise B2B,4,82.65,11.82,5.69,291.52
+ORD-50410,2024-08-07,Grace Brown,grace.brown410@shopper.org,(708) 856-8850,4532-4238-0427-5868,Electronics,West,Retail Store,9,136.36,5.04,19.87,1165.39
+ORD-50411,2024-09-25,Lucas Menon,lucas.menon411@shopper.org,(337) 353-6985,4532-1147-1415-3697,Office Supplies,North,Retail Store,10,226.77,9.51,23.26,2052.04
+ORD-50412,2025-07-25,Meera Wilson,meera.wilson412@shopper.org,(390) 704-9895,4532-9826-0365-1355,Apparel,North,Retail Store,7,70.43,7.81,19.49,454.51
+ORD-50413,2024-05-19,Siddharth Kumar,siddharth.kumar413@shopper.org,(449) 340-7406,4532-5891-7216-1250,Office Supplies,North,Online,7,122.47,14.61,20.51,732.04
+ORD-50414,2024-03-05,Arjun Davis,arjun.davis414@shopper.org,(521) 632-2136,4532-7202-5533-4791,Furniture,East,Online,240,82.61,77.7,21.03,4421.29
+ORD-50415,2024-03-11,Julia Nair,julia.nair415@shopper.org,(719) 316-5723,4532-6519-4626-4511,Furniture,North,Retail Store,5,93.58,9.03,26.49,425.65
+ORD-50416,2024-04-28,Neha Anderson,neha.anderson416@shopper.org,(727) 793-7056,4532-5961-8113-4640,Furniture,South,Online,8,155.47,1.56,24.03,1224.36
+ORD-50417,2024-10-06,Divya Johnson,divya.johnson417@shopper.org,(476) 781-8969,4532-1530-2887-6049,Furniture,West,Retail Store,5,66.11,16.1,12.93,277.33
+ORD-50418,2024-01-25,Lucas Sharma,lucas.sharma418@shopper.org,(885) 537-6946,4532-4194-4547-6691,Electronics,North,Online,7,34.26,7.24,22.67,222.46
+ORD-50419,2024-05-04,Kavya Jinkala,kavya.jinkala419@shopper.org,(693) 389-9899,4532-5973-6369-8477,Electronics,East,Retail Store,3,82.11,8.77,13.86,224.73
+ORD-50420,2024-08-01,Fiona Menon,fiona.menon420@shopper.org,(268) 644-1985,4532-1008-4838-6527,Electronics,West,Enterprise B2B,7,128.47,16.88,29.41,747.49
+ORD-50421,2024-04-21,Lucas Patel,lucas.patel421@shopper.org,(889) 733-1305,4532-6997-0995-5676,Furniture,East,Retail Store,7,176.88,6.94,20.3,1152.23
+ORD-50422,2025-09-18,Kavya Patel,kavya.patel422@shopper.org,(347) 400-9906,4532-6386-4497-4780,Electronics,West,Retail Store,4,77.71,7.4,8.34,287.84
+ORD-50423,2025-09-12,Divya Brown,divya.brown423@shopper.org,(373) 280-5913,4532-9089-1944-1173,Furniture,South,Online,2,208.01,3.8,1.76,400.21
+ORD-50424,2024-04-08,Fiona Williams,fiona.williams424@shopper.org,(276) 486-8384,4532-7919-2789-5725,Apparel,East,Online,8,168.09,14.17,24.22,1154.17
+ORD-50425,2025-10-03,Julia Verma,julia.verma425@shopper.org,(457) 415-4497,4532-7926-1411-6557,Furniture,North,Retail Store,9,56.36,4.33,19.17,485.28
+ORD-50426,2024-07-12,Vikram Kumar,vikram.kumar426@shopper.org,(843) 712-8858,4532-0394-5013-8752,Office Supplies,East,Enterprise B2B,4,135.89,8.94,24.36,494.97
+ORD-50427,2024-07-08,Ethan Gupta,ethan.gupta427@shopper.org,(745) 239-1306,4532-3741-1087-7378,Apparel,North,Online,7,95.96,16.69,22.77,559.61
+ORD-50428,2024-01-10,Nikhil Verma,nikhil.verma428@shopper.org,(216) 541-7572,4532-2675-6409-0763,Office Supplies,North,Enterprise B2B,5,134.11,16.94,28.21,556.96
+ORD-50429,2024-02-03,Sneha Kumar,sneha.kumar429@shopper.org,(266) 611-6646,4532-5191-3927-0886,Apparel,West,Retail Store,6,182.78,3.9,25.99,1053.91
+ORD-50430,2025-01-17,Hannah Patel,hannah.patel430@shopper.org,(799) 414-3411,4532-8207-2646-3169,Office Supplies,East,Retail Store,4,198.06,4.21,24.95,758.89
+ORD-50431,2024-03-30,Bob Verma,bob.verma431@shopper.org,(746) 260-8651,4532-0021-3693-0372,Furniture,East,Online,5,77.66,12.29,27.1,340.58
+ORD-50432,2024-12-28,Liam Patel,liam.patel432@shopper.org,(833) 605-5200,4532-9910-7409-5794,Office Supplies,North,Enterprise B2B,6,117.42,2.73,21.78,685.29
+ORD-50433,2024-01-27,Vikram Nair,vikram.nair433@shopper.org,(724) 749-3909,4532-1715-7897-0509,Apparel,East,Enterprise B2B,6,136.25,8.28,16.33,749.81
+ORD-50434,2024-01-28,Sneha Wilson,sneha.wilson434@shopper.org,(717) 410-6920,4532-1980-3546-7381,Apparel,South,Online,5,111.38,11.36,19.25,493.64
+ORD-50435,2025-04-02,Grace Brown,grace.brown435@shopper.org,(430) 807-9436,4532-5714-9232-3778,Office Supplies,West,Online,3,100.39,4.98,26.15,286.17
+ORD-50436,2025-08-02,Kavya Williams,kavya.williams436@shopper.org,(661) 664-5844,4532-1836-5538-0270,Office Supplies,South,Online,6,126.01,10.69,6.32,675.24
+ORD-50437,2025-04-11,Aarav Kumar,aarav.kumar437@shopper.org,(881) 805-7670,4532-2803-0122-0064,Apparel,North,Online,6,156.73,16.71,16.33,783.24
+ORD-50438,2025-01-19,Noah Verma,noah.verma438@shopper.org,(619) 780-4568,4532-2643-6073-2292,Furniture,East,Retail Store,4,104.1,3.36,4.06,402.41
+ORD-50439,2024-08-11,Sophia Verma,sophia.verma439@shopper.org,(757) 457-6781,4532-0633-1939-7524,Electronics,South,Retail Store,9,202.65,0.9,13.14,1807.44
+ORD-50440,2025-09-18,Charlie Verma,charlie.verma440@shopper.org,(654) 759-1704,4532-1191-7728-3204,Furniture,West,Retail Store,5,124.61,6.58,26.79,582.05
+ORD-50441,2025-05-20,Hannah Nair,hannah.nair441@shopper.org,(206) 545-5455,4532-2981-0738-9263,Apparel,West,Online,4,159.98,10.97,19.33,569.72
+ORD-50442,2024-08-07,Nikhil Wilson,nikhil.wilson442@shopper.org,(718) 223-8421,4532-9169-1619-0347,Apparel,South,Online,6,169.91,9.47,18.64,922.92
+ORD-50443,2024-10-07,Fiona Brown,fiona.brown443@shopper.org,(672) 507-7497,4532-6808-7472-2232,Furniture,West,Enterprise B2B,3,57.8,7.84,10.68,159.81
+ORD-50444,2025-01-17,Nikhil Anderson,nikhil.anderson444@shopper.org,(318) 739-5381,4532-3163-9519-5315,Office Supplies,West,Retail Store,3,120.84,11.55,24.21,320.65
+ORD-50445,2025-10-29,Ananya Wilson,ananya.wilson445@shopper.org,(253) 409-4960,4532-5337-7597-9239,Electronics,North,Enterprise B2B,5,103.22,2.17,19.42,504.9
+ORD-50446,2024-02-04,Diana Verma,diana.verma446@shopper.org,(666) 795-2015,4532-5988-7265-8127,Furniture,South,Retail Store,5,140.09,3.15,3.58,678.39
+ORD-50447,2024-05-05,Noah Miller,noah.miller447@shopper.org,(879) 809-5539,4532-5434-1167-7139,Apparel,East,Online,8,95.22,14.77,31.98,649.25
+ORD-50448,2025-09-19,Arjun Taylor,arjun.taylor448@shopper.org,(894) 876-9820,4532-9155-7029-5442,Office Supplies,East,Online,5,100.98,8.34,20.72,462.79
+ORD-50449,2024-03-23,Karthik Williams,karthik.williams449@shopper.org,(365) 749-5100,4532-4224-8668-6608,Electronics,East,Online,8,73.41,6.85,18.85,547.05
+ORD-50450,2024-11-27,Diana Wilson,diana.wilson450@shopper.org,(370) 529-8001,4532-6114-8986-3046,Office Supplies,South,Online,9,167.85,9.53,32.12,1366.69
+ORD-50451,2024-09-12,Karthik Kumar,karthik.kumar451@shopper.org,(346) 766-9677,4532-9805-6022-5544,Furniture,West,Enterprise B2B,7,64.78,11.41,17.3,401.72
+ORD-50452,2024-03-24,Bob Menon,bob.menon452@shopper.org,(241) 368-4710,4532-1204-6778-5981,Furniture,South,Online,103,125.62,88.56,7.14,1480.21
+ORD-50453,2025-01-03,Rohan Anderson,rohan.anderson453@shopper.org,(327) 552-8016,4532-4518-7850-7411,Apparel,East,Retail Store,4,123.39,10.65,12.39,441.0
+ORD-50454,2025-07-08,Maya Williams,maya.williams454@shopper.org,(359) 732-9802,4532-6359-0061-5081,Electronics,East,Retail Store,5,71.62,9.9,20.91,322.65
+ORD-50455,2025-09-20,Aarav Smith,aarav.smith455@shopper.org,(245) 281-4497,4532-0452-5571-1354,Electronics,West,Enterprise B2B,7,61.32,14.04,32.71,368.97
+ORD-50456,2024-01-21,Sophia Davis,sophia.davis456@shopper.org,(808) 205-5335,4532-5882-9546-0425,Furniture,East,Enterprise B2B,6,121.13,0.0,21.66,726.78
+ORD-50457,2024-05-31,Bob Johnson,bob.johnson457@shopper.org,(769) 394-5505,4532-5348-1366-5905,Apparel,South,Online,4,131.85,13.11,24.47,458.26
+ORD-50458,2024-12-16,Arjun Menon,arjun.menon458@shopper.org,(486) 696-3855,4532-3458-2002-6894,Apparel,East,Online,7,61.83,6.72,22.83,403.73
+ORD-50459,2025-09-29,Neha Davis,neha.davis459@shopper.org,(649) 611-1467,4532-0072-6945-6517,Office Supplies,North,Retail Store,5,60.59,16.23,15.5,253.78
+ORD-50460,2024-08-02,Maya Williams,maya.williams460@shopper.org,(533) 245-3133,4532-1910-3270-1910,Apparel,West,Enterprise B2B,5,164.05,15.59,9.96,692.37
+ORD-50461,2024-12-22,Arjun Jinkala,arjun.jinkala461@shopper.org,(817) 875-4608,4532-6753-8155-4375,Furniture,East,Enterprise B2B,5,98.6,10.56,20.72,440.94
+ORD-50462,2024-10-22,Divya Miller,divya.miller462@shopper.org,(544) 326-8270,4532-0671-2312-6284,Furniture,South,Retail Store,4,94.13,4.11,6.84,361.05
+ORD-50463,2025-08-09,Divya Sharma,divya.sharma463@shopper.org,(320) 828-5125,4532-9156-7609-2008,Furniture,South,Online,6,109.11,9.97,27.15,589.39
+ORD-50464,2025-03-02,Vikram Taylor,vikram.taylor464@shopper.org,(659) 750-3719,4532-3778-6484-3413,Office Supplies,East,Online,6,168.56,6.22,23.52,948.45
+ORD-50465,2025-07-12,Nikhil Jinkala,nikhil.jinkala465@shopper.org,(497) 711-1156,4532-5196-0936-8665,Office Supplies,North,Online,5,165.7,16.3,20.72,693.45
+ORD-50466,2025-04-12,Divya Kumar,divya.kumar466@shopper.org,(538) 272-6047,4532-3789-4723-2582,Apparel,West,Retail Store,2,97.74,6.52,14.36,182.73
+ORD-50467,2024-02-19,Bob Nair,bob.nair467@shopper.org,(681) 264-9341,4532-3988-9260-4171,Electronics,East,Enterprise B2B,5,15.0,6.92,22.59,69.81
+ORD-50468,2025-03-06,Fiona Kumar,fiona.kumar468@shopper.org,(570) 890-3997,4532-8107-9710-2903,Electronics,South,Online,5,73.36,0.0,18.79,366.8
+ORD-50469,2024-09-22,Bob Jones,bob.jones469@shopper.org,(214) 642-6995,4532-4775-6541-5899,Furniture,North,Online,4,146.96,12.01,21.65,517.24
+ORD-50470,2025-03-30,Aarav Anderson,aarav.anderson470@shopper.org,(594) 377-6319,4532-6375-9150-7528,Office Supplies,East,Retail Store,5,91.03,8.41,15.11,416.87
+ORD-50471,2025-07-04,Neha Miller,neha.miller471@shopper.org,(675) 681-2869,4532-8592-4731-0376,Apparel,South,Online,6,82.92,4.14,30.31,476.92
+ORD-50472,2024-04-07,Julia Anderson,julia.anderson472@shopper.org,(468) 337-2629,4532-3596-1076-1982,Electronics,West,Online,5,115.47,9.61,26.65,521.87
+ORD-50473,2025-07-19,Maya Taylor,maya.taylor473@shopper.org,(889) 545-1543,4532-6329-7950-9428,Apparel,South,Retail Store,7,90.31,9.98,19.32,569.08
+ORD-50474,2024-09-10,Bob Iyer,bob.iyer474@shopper.org,(523) 644-4789,4532-0084-7565-9282,Electronics,South,Online,5,168.79,11.38,14.74,747.91
+ORD-50475,2025-11-26,Charlie Jones,charlie.jones475@shopper.org,(674) 627-3211,4532-0088-9206-1054,Electronics,East,Online,7,108.56,13.42,27.14,657.94
+ORD-50476,2025-09-06,Karthik Jinkala,karthik.jinkala476@shopper.org,(546) 882-9639,4532-8945-7424-3221,Furniture,North,Online,5,98.02,7.09,16.83,455.35
+ORD-50477,2024-07-18,Julia Verma,julia.verma477@shopper.org,(423) 746-2737,4532-5900-8551-9923,Furniture,North,Online,3,121.08,2.56,27.45,353.94
+ORD-50478,2025-04-14,Grace Reddy,grace.reddy478@shopper.org,(202) 343-1268,4532-9817-7596-1089,Electronics,West,Retail Store,8,110.82,16.41,22.03,741.08
+ORD-50479,2024-08-28,Bob Taylor,bob.taylor479@shopper.org,(529) 813-4440,4532-1677-1287-9952,Apparel,East,Online,3,126.89,7.96,15.72,350.37
+ORD-50480,2024-07-12,Neha Kumar,neha.kumar480@shopper.org,(882) 628-3958,4532-5360-9252-9058,Apparel,North,Online,5,74.59,6.89,12.89,347.25
+ORD-50481,2024-05-11,Sneha Davis,sneha.davis481@shopper.org,(864) 558-8679,4532-5244-5415-1737,Apparel,West,Enterprise B2B,6,162.99,8.24,14.43,897.36
+ORD-50482,2024-06-10,Grace Reddy,grace.reddy482@shopper.org,(644) 608-9941,4532-1146-5269-8240,Office Supplies,West,Online,4,141.89,7.21,12.25,526.64
+ORD-50483,2024-02-26,Divya Patel,divya.patel483@shopper.org,(780) 757-2982,4532-2720-5652-5896,Office Supplies,West,Enterprise B2B,7,183.0,5.59,27.37,1209.39
+ORD-50484,2025-09-14,Priya Williams,priya.williams484@shopper.org,(475) 704-4308,4532-5838-9459-9277,Electronics,South,Enterprise B2B,3,145.39,8.46,29.09,399.27
+ORD-50485,2025-05-09,Nikhil Johnson,nikhil.johnson485@shopper.org,(435) 655-9424,4532-7254-8001-1296,Furniture,East,Enterprise B2B,4,197.41,15.45,23.41,667.64
+ORD-50486,2024-08-10,Fiona Johnson,fiona.johnson486@shopper.org,(406) 584-6117,4532-3786-4345-9752,Furniture,East,Retail Store,3,140.66,7.5,20.37,390.33
+ORD-50487,2024-08-01,Olivia Reddy,olivia.reddy487@shopper.org,(382) 627-8865,4532-6469-1640-6514,Electronics,North,Retail Store,5,136.01,13.04,22.1,591.37
+ORD-50488,2024-12-12,Kavya Verma,kavya.verma488@shopper.org,(286) 285-6479,4532-1040-3569-7258,Furniture,West,Online,9,93.56,15.68,13.61,710.01
+ORD-50489,2025-11-19,Fiona Jones,fiona.jones489@shopper.org,(592) 785-4872,4532-1701-8404-2547,Office Supplies,North,Retail Store,8,70.03,0.0,16.44,560.24
+ORD-50490,2025-07-30,Alice Iyer,alice.iyer490@shopper.org,(808) 444-1675,4532-1887-5053-6791,Office Supplies,West,Retail Store,7,128.14,2.19,12.11,877.34
+ORD-50491,2025-10-23,Siddharth Miller,siddharth.miller491@shopper.org,(384) 550-1819,4532-7811-4479-8356,Apparel,North,Enterprise B2B,8,222.89,7.72,10.69,1645.46
+ORD-50492,2025-05-05,Siddharth Nair,siddharth.nair492@shopper.org,(544) 729-7052,4532-0704-7227-3988,Electronics,South,Enterprise B2B,3,128.45,1.67,16.15,378.91
+ORD-50493,2024-06-08,Divya Jones,divya.jones493@shopper.org,(216) 501-3539,4532-2399-0049-7341,Office Supplies,West,Retail Store,5,156.86,12.72,17.34,684.54
+ORD-50494,2025-09-02,Siddharth Taylor,siddharth.taylor494@shopper.org,(309) 749-7406,4532-1721-8108-8036,Office Supplies,West,Retail Store,4,88.0,3.19,23.48,340.77
+ORD-50495,2025-10-31,Rohan Reddy,rohan.reddy495@shopper.org,(551) 225-5941,4532-0142-9812-0189,Electronics,North,Online,5,103.35,10.62,33.8,461.87
+ORD-50496,2024-06-05,Arjun Jinkala,arjun.jinkala496@shopper.org,(611) 863-7703,4532-8186-5919-2920,Apparel,West,Retail Store,7,156.96,8.61,26.77,1004.12
+ORD-50497,2024-04-27,Priya Jinkala,priya.jinkala497@shopper.org,(705) 774-9118,4532-6931-1319-7439,Office Supplies,North,Retail Store,6,57.6,3.61,21.13,333.12
+ORD-50498,2024-04-20,Vikram Gupta,vikram.gupta498@shopper.org,(522) 692-9234,4532-8023-4413-2608,Apparel,North,Retail Store,136,51.39,93.91,21.9,425.63
+ORD-50499,2025-09-03,Diana Verma,diana.verma499@shopper.org,(843) 741-4143,4532-8139-3009-1751,Office Supplies,North,Retail Store,3,99.9,10.16,19.41,269.25
+ORD-50500,2024-05-02,Divya Taylor,divya.taylor500@shopper.org,(768) 355-6843,4532-6237-8249-6879,Furniture,West,Online,6,67.71,15.81,31.16,342.03
+ORD-50501,2025-03-27,Vikram Taylor,vikram.taylor501@shopper.org,(518) 520-8793,4532-2955-2793-8513,Apparel,South,Retail Store,4,201.08,9.53,24.08,727.67
+ORD-50502,2024-10-26,Hannah Kumar,hannah.kumar502@shopper.org,(202) 898-9829,4532-7575-1109-4553,Apparel,West,Retail Store,3,87.46,3.53,11.32,253.12
+ORD-50503,2025-08-01,Maya Menon,maya.menon503@shopper.org,(684) 538-8447,4532-2104-5087-4668,Apparel,West,Online,5,154.58,8.03,23.74,710.84
+ORD-50504,2025-10-24,Maya Reddy,maya.reddy504@shopper.org,(732) 341-8412,4532-8618-7588-1736,Office Supplies,West,Online,10,114.37,11.37,15.93,1013.66
+ORD-50505,2025-01-18,Karthik Verma,karthik.verma505@shopper.org,(450) 720-3289,4532-0118-1845-2167,Electronics,North,Retail Store,7,25.37,10.37,19.44,159.17
+ORD-50506,2024-08-24,Alice Williams,alice.williams506@shopper.org,(724) 451-3859,4532-3412-3718-6942,Office Supplies,North,Retail Store,7,91.18,8.45,31.85,584.33
+ORD-50507,2024-01-23,Maya Miller,maya.miller507@shopper.org,(373) 669-3333,4532-6277-8973-1295,Furniture,South,Online,4,141.33,16.18,20.01,473.85
+ORD-50508,2024-10-04,Nikhil Anderson,nikhil.anderson508@shopper.org,(566) 865-2109,4532-0192-7418-2723,Electronics,West,Enterprise B2B,4,177.01,14.77,21.61,603.46
+ORD-50509,2024-05-01,Aarav Miller,aarav.miller509@shopper.org,(685) 651-3450,4532-6384-7515-8099,Apparel,South,Enterprise B2B,5,88.03,4.63,8.51,419.77
+ORD-50510,2024-06-26,Karthik Reddy,karthik.reddy510@shopper.org,(429) 897-7898,4532-2819-7983-1554,Office Supplies,South,Retail Store,7,129.52,11.02,14.96,806.73
+ORD-50511,2024-12-05,Liam Jones,liam.jones511@shopper.org,(794) 812-4442,4532-9352-8470-5924,Electronics,South,Online,2,85.98,3.24,28.51,166.39
+ORD-50512,2025-02-22,Liam Anderson,liam.anderson512@shopper.org,(318) 607-1981,4532-1683-1278-9302,Furniture,North,Retail Store,3,54.88,0.0,24.98,164.64
+ORD-50513,2025-06-16,Aarav Jinkala,aarav.jinkala513@shopper.org,(880) 487-7988,4532-9723-4297-6403,Electronics,West,Retail Store,7,188.77,10.29,13.88,1185.42
+ORD-50514,2025-08-25,Liam Verma,liam.verma514@shopper.org,(216) 882-2503,4532-1473-0447-6235,Apparel,South,Enterprise B2B,3,172.28,11.97,33.36,454.97
+ORD-50515,2025-05-19,Ethan Menon,ethan.menon515@shopper.org,(421) 539-9867,4532-7073-5244-1512,Electronics,East,Retail Store,3,101.98,2.68,12.79,297.74
+ORD-50516,2024-03-28,Siddharth Smith,siddharth.smith516@shopper.org,(593) 266-5588,4532-4864-2067-6926,Office Supplies,East,Online,6,106.34,13.79,1.21,550.05
+ORD-50517,2024-03-28,Liam Jinkala,liam.jinkala517@shopper.org,(486) 447-8100,4532-9257-7419-5603,Electronics,West,Enterprise B2B,7,105.61,8.11,33.46,679.32
+ORD-50518,2025-10-11,Aarav Taylor,aarav.taylor518@shopper.org,(405) 888-5234,4532-8352-0116-4066,Furniture,South,Enterprise B2B,5,131.49,8.41,19.94,602.16
+ORD-50519,2025-06-28,Nikhil Brown,nikhil.brown519@shopper.org,(842) 807-1413,4532-1253-8485-6492,Electronics,South,Retail Store,9,3000.09,10.2,470.53,24246.73
+ORD-50520,2024-02-20,Sneha Williams,sneha.williams520@shopper.org,(463) 661-9538,4532-9759-3626-6255,Electronics,East,Retail Store,3,66.0,17.81,19.76,162.74
+ORD-50521,2024-01-29,Liam Sharma,liam.sharma521@shopper.org,(202) 257-9929,4532-1265-3870-8183,Apparel,East,Retail Store,5,81.03,11.18,12.93,359.85
+ORD-50522,2024-12-25,Noah Jinkala,noah.jinkala522@shopper.org,(825) 482-8379,4532-2459-7315-9387,Electronics,West,Retail Store,6,225.98,7.43,23.39,1255.14
+ORD-50523,2025-06-16,Vikram Smith,vikram.smith523@shopper.org,(786) 688-7688,4532-4583-2796-3368,Office Supplies,East,Enterprise B2B,4,121.32,5.56,13.25,458.3
+ORD-50524,2025-08-18,Grace Davis,grace.davis524@shopper.org,(432) 663-7413,4532-7977-1738-8797,Office Supplies,North,Enterprise B2B,5,95.31,0.0,15.48,476.55
+ORD-50525,2025-07-21,Olivia Reddy,olivia.reddy525@shopper.org,(570) 503-5404,4532-3503-5529-9643,Furniture,East,Enterprise B2B,5,170.04,6.37,22.55,796.04
+ORD-50526,2024-08-27,Lucas Wilson,lucas.wilson526@shopper.org,(440) 599-5689,4532-4332-0177-8976,Furniture,East,Online,5,187.94,10.25,18.66,843.38
+ORD-50527,2024-06-01,Vikram Iyer,vikram.iyer527@shopper.org,(544) 678-6181,4532-7604-9490-9722,Furniture,North,Enterprise B2B,6,167.08,9.76,23.24,904.64
+ORD-50528,2024-04-28,Hannah Nair,hannah.nair528@shopper.org,(567) 763-5610,4532-8079-2210-0273,Apparel,South,Enterprise B2B,5,109.19,9.23,25.02,495.56
+ORD-50529,2025-03-07,Divya Smith,divya.smith529@shopper.org,(637) 741-7689,4532-3611-1617-2979,Apparel,South,Enterprise B2B,10,81.61,9.08,21.8,742.0
+ORD-50530,2024-07-20,Fiona Menon,fiona.menon530@shopper.org,(679) 315-1174,4532-7749-8209-4004,Office Supplies,East,Online,6,144.16,15.83,23.1,728.04
+ORD-50531,2024-10-24,Bob Miller,bob.miller531@shopper.org,(363) 536-7875,4532-9510-2681-9386,Apparel,West,Enterprise B2B,3,209.54,13.07,9.12,546.46
+ORD-50532,2024-05-10,Sophia Sharma,sophia.sharma532@shopper.org,(814) 559-9571,4532-1545-2774-6600,Office Supplies,South,Enterprise B2B,5,167.82,3.3,28.87,811.41
+ORD-50533,2024-02-22,Olivia Verma,olivia.verma533@shopper.org,(859) 704-3374,4532-0681-6412-8528,Office Supplies,West,Enterprise B2B,9,72.57,4.8,27.96,621.78
+ORD-50534,2024-03-08,Olivia Patel,olivia.patel534@shopper.org,(799) 643-4250,4532-1146-9075-8410,Furniture,North,Online,6,119.12,9.51,11.47,646.75
+ORD-50535,2024-12-17,Divya Patel,divya.patel535@shopper.org,(656) 223-8085,4532-4243-0804-7944,Electronics,South,Retail Store,5,169.22,12.58,18.09,739.66
+ORD-50536,2024-07-06,Rohan Jinkala,rohan.jinkala536@shopper.org,(522) 420-9943,4532-6031-7840-7276,Electronics,West,Enterprise B2B,2,160.01,8.72,24.91,292.11
+ORD-50537,2024-06-10,Ethan Anderson,ethan.anderson537@shopper.org,(326) 517-9808,4532-6674-6051-9247,Furniture,South,Online,5,153.82,13.55,26.05,664.89
+ORD-50538,2025-05-12,Arjun Jinkala,arjun.jinkala538@shopper.org,(340) 327-8127,4532-2959-4052-7315,Apparel,South,Online,3,106.43,10.43,9.48,285.99
+ORD-50539,2024-08-01,Rohan Menon,rohan.menon539@shopper.org,(833) 312-5772,4532-0928-1159-9030,Furniture,East,Enterprise B2B,5,73.24,8.8,15.72,333.97
+ORD-50540,2024-10-24,Charlie Nair,charlie.nair540@shopper.org,(233) 210-6709,4532-3532-7938-9573,Furniture,South,Online,6,121.1,4.41,15.97,694.56
+ORD-50541,2024-10-15,Hannah Verma,hannah.verma541@shopper.org,(453) 446-3060,4532-2882-7418-0900,Electronics,South,Retail Store,3,15.0,9.27,15.17,40.83
+ORD-50542,2025-11-09,Bob Williams,bob.williams542@shopper.org,(391) 742-3140,4532-5434-2016-8781,Electronics,North,Retail Store,4,211.45,1.79,20.47,830.66
+ORD-50543,2025-05-22,Bob Smith,bob.smith543@shopper.org,(709) 294-2498,4532-9595-2723-2553,Furniture,South,Online,5,50.67,16.57,15.73,211.37
+ORD-50544,2025-02-28,Maya Iyer,maya.iyer544@shopper.org,(638) 790-5578,4532-3007-4133-1758,Furniture,West,Online,3,122.08,10.28,19.64,328.59
+ORD-50545,2025-10-10,Aarav Miller,aarav.miller545@shopper.org,(338) 796-3939,4532-5891-8186-3912,Electronics,North,Retail Store,6,129.56,8.96,14.67,707.71
+ORD-50546,2024-05-01,Nikhil Gupta,nikhil.gupta546@shopper.org,(564) 534-4330,4532-6787-8710-0553,Electronics,West,Retail Store,2,147.35,8.32,13.57,270.18
+ORD-50547,2024-02-24,Priya Smith,priya.smith547@shopper.org,(437) 488-4091,4532-8360-8451-1118,Furniture,East,Enterprise B2B,5,91.4,10.33,19.63,409.79
+ORD-50548,2024-12-28,Ananya Anderson,ananya.anderson548@shopper.org,(454) 733-9852,4532-4803-7605-8742,Apparel,South,Enterprise B2B,7,65.37,14.07,22.23,393.21
+ORD-50549,2025-10-02,Liam Johnson,liam.johnson549@shopper.org,(386) 201-6627,4532-7353-8078-1062,Furniture,South,Enterprise B2B,4,141.43,13.15,13.9,491.33
+ORD-50550,2025-01-28,Priya Smith,priya.smith550@shopper.org,(376) 849-4999,4532-2797-2418-2406,Electronics,East,Enterprise B2B,6,103.7,5.85,14.07,585.8
+ORD-50551,2024-05-27,Isaac Kumar,isaac.kumar551@shopper.org,(204) 365-8113,4532-3213-0974-9132,Office Supplies,North,Retail Store,3,106.03,2.36,25.38,310.58
+ORD-50552,2025-07-15,Hannah Reddy,hannah.reddy552@shopper.org,(248) 209-8854,4532-0389-5728-8854,Electronics,East,Enterprise B2B,6,192.12,16.92,18.2,957.68
+ORD-50553,2024-10-16,Neha Anderson,neha.anderson553@shopper.org,(818) 402-8642,4532-4846-6540-6281,Office Supplies,North,Online,5,179.16,5.92,26.71,842.77
+ORD-50554,2024-07-15,Sneha Verma,sneha.verma554@shopper.org,(421) 301-5922,4532-3354-2672-9520,Office Supplies,West,Enterprise B2B,4,120.74,9.84,32.5,435.44
+ORD-50555,2025-05-10,Divya Kumar,divya.kumar555@shopper.org,(849) 632-4309,4532-0816-8131-2764,Office Supplies,East,Online,3,81.8,0.85,25.23,243.31
+ORD-50556,2025-09-20,Divya Jinkala,divya.jinkala556@shopper.org,(745) 822-3289,4532-4676-1704-9515,Office Supplies,East,Retail Store,5,76.9,10.92,14.31,342.51
+ORD-50557,2025-08-04,Sneha Brown,sneha.brown557@shopper.org,(687) 693-1354,4532-5013-1193-8308,Electronics,East,Retail Store,3,94.34,15.3,15.15,239.72
+ORD-50558,2025-06-04,Ananya Menon,ananya.menon558@shopper.org,(553) 361-5668,4532-0755-9460-6536,Office Supplies,East,Retail Store,5,104.77,0.0,15.51,523.85
+ORD-50559,2025-06-29,Alice Johnson,alice.johnson559@shopper.org,(630) 365-6396,4532-4798-3539-3435,Electronics,North,Retail Store,4,180.91,2.9,21.57,702.65
+ORD-50560,2025-06-06,Aarav Brown,aarav.brown560@shopper.org,(741) 251-1092,4532-4204-9932-9315,Electronics,North,Retail Store,7,184.16,10.16,16.4,1158.15
+ORD-50561,2025-06-09,Hannah Sharma,hannah.sharma561@shopper.org,(589) 604-5195,4532-4820-6119-3602,Office Supplies,West,Online,6,68.61,10.81,19.87,367.16
+ORD-50562,2025-07-14,Sophia Brown,sophia.brown562@shopper.org,(555) 498-3373,4532-0315-3986-1264,Furniture,East,Online,3,79.9,5.78,20.21,225.85
+ORD-50563,2025-05-07,Olivia Williams,olivia.williams563@shopper.org,(851) 511-6969,4532-4483-8583-7042,Electronics,North,Online,3,145.73,5.43,22.27,413.45
+ORD-50564,2024-07-16,Ethan Menon,ethan.menon564@shopper.org,(376) 820-5778,4532-2676-2461-6201,Furniture,North,Retail Store,4,129.88,13.66,14.52,448.55
+ORD-50565,2025-10-03,Noah Anderson,noah.anderson565@shopper.org,(430) 661-8267,4532-2555-0666-9943,Furniture,South,Retail Store,6,138.41,3.47,19.92,801.64
+ORD-50566,2025-11-14,Vikram Johnson,vikram.johnson566@shopper.org,(213) 215-9996,4532-9715-9688-0642,Office Supplies,North,Enterprise B2B,3,80.34,3.04,22.63,233.69
+ORD-50567,2025-08-05,Aarav Miller,aarav.miller567@shopper.org,(691) 235-4482,4532-6381-9183-6614,Electronics,East,Enterprise B2B,5,80.95,6.58,20.74,378.12
+ORD-50568,2025-09-17,Divya Johnson,divya.johnson568@shopper.org,(418) 314-1835,4532-7145-3045-2049,Electronics,East,Enterprise B2B,6,86.44,9.4,8.82,469.89
+ORD-50569,2025-03-12,Divya Patel,divya.patel569@shopper.org,(315) 632-8862,4532-0145-2930-0576,Electronics,West,Enterprise B2B,7,120.32,20.2,27.26,672.11
+ORD-50570,2024-05-30,Alice Miller,alice.miller570@shopper.org,(455) 548-3280,4532-4281-0849-8678,Office Supplies,West,Retail Store,5,114.94,5.0,31.56,545.97
+ORD-50571,2025-09-23,Isaac Smith,isaac.smith571@shopper.org,(699) 889-6198,4532-6607-2010-8125,Electronics,West,Online,3,122.06,3.73,2.61,352.52
+ORD-50572,2025-03-25,Lucas Anderson,lucas.anderson572@shopper.org,(532) 819-3743,4532-9247-5406-4152,Furniture,South,Online,3,112.92,13.92,15.83,291.6
+ORD-50573,2025-03-18,Charlie Smith,charlie.smith573@shopper.org,(375) 682-1079,4532-2523-4037-0325,Apparel,West,Enterprise B2B,4,128.18,4.98,15.38,487.19
+ORD-50574,2024-12-20,Arjun Gupta,arjun.gupta574@shopper.org,(389) 304-2882,4532-3186-9356-7567,Furniture,North,Enterprise B2B,8,121.38,7.45,18.17,898.7
+ORD-50575,2024-02-12,Neha Nair,neha.nair575@shopper.org,(261) 349-4055,4532-9341-1397-6004,Apparel,North,Enterprise B2B,9,79.12,12.25,18.56,624.85
+ORD-50576,2024-01-02,Nikhil Jinkala,nikhil.jinkala576@shopper.org,(750) 511-9150,4532-0909-9299-4236,Office Supplies,West,Online,9,110.42,3.72,21.09,956.81
+ORD-50577,2024-08-01,Vikram Brown,vikram.brown577@shopper.org,(692) 202-8783,4532-3241-1129-6912,Apparel,South,Enterprise B2B,6,181.38,2.07,17.35,1065.75
+ORD-50578,2024-10-31,Aarav Jinkala,aarav.jinkala578@shopper.org,(305) 435-1071,4532-1524-0921-6742,Apparel,East,Enterprise B2B,7,118.16,7.71,17.46,763.35
+ORD-50579,2024-10-11,Liam Sharma,liam.sharma579@shopper.org,(241) 369-5976,4532-0584-9907-3143,Apparel,West,Enterprise B2B,8,73.63,14.18,26.93,505.51
+ORD-50580,2024-05-14,Olivia Williams,olivia.williams580@shopper.org,(737) 335-5833,4532-1763-2040-8567,Office Supplies,West,Online,4,155.9,2.55,25.48,607.7
+ORD-50581,2024-04-13,Olivia Menon,olivia.menon581@shopper.org,(347) 256-6468,4532-0665-0088-7591,Electronics,West,Retail Store,6,162.07,0.0,28.9,972.42
+ORD-50582,2024-06-21,Noah Wilson,noah.wilson582@shopper.org,(582) 335-4583,4532-4722-5333-6283,Furniture,South,Retail Store,9,107.51,0.85,16.17,959.37
+ORD-50583,2024-06-21,Sneha Johnson,sneha.johnson583@shopper.org,(476) 878-9063,4532-1254-0099-2065,Apparel,North,Enterprise B2B,5,103.28,6.48,20.7,482.94
+ORD-50584,2025-08-14,Charlie Taylor,charlie.taylor584@shopper.org,(497) 734-5787,4532-8539-7771-5367,Apparel,East,Retail Store,4,159.1,9.26,30.55,577.47
+ORD-50585,2024-10-01,Meera Reddy,meera.reddy585@shopper.org,(824) 843-2891,4532-0289-1949-1209,Office Supplies,West,Online,5,4170.64,8.66,378.93,19047.31
+ORD-50586,2024-06-23,Bob Nair,bob.nair586@shopper.org,(865) 457-5691,4532-6845-4011-8692,Apparel,West,Enterprise B2B,11,88.97,6.69,13.94,913.2
+ORD-50587,2025-05-31,Maya Taylor,maya.taylor587@shopper.org,(891) 536-5216,4532-8288-2205-1788,Furniture,West,Enterprise B2B,9,3248.98,10.03,588.15,26307.97
+ORD-50588,2024-12-07,Hannah Williams,hannah.williams588@shopper.org,(296) 623-4366,4532-0506-6471-2985,Furniture,East,Online,7,98.29,2.77,10.75,668.97
+ORD-50589,2024-02-08,Sophia Verma,sophia.verma589@shopper.org,(844) 311-7075,4532-3698-4021-0205,Apparel,North,Retail Store,5,128.18,6.99,15.71,596.1
+ORD-50590,2024-07-12,Grace Miller,grace.miller590@shopper.org,(395) 598-7394,4532-7919-8173-2087,Electronics,East,Online,7,53.54,5.16,25.75,355.44
+ORD-50591,2025-09-20,Isaac Taylor,isaac.taylor591@shopper.org,(814) 840-8414,4532-1192-9372-2580,Electronics,East,Enterprise B2B,6,91.34,13.17,17.71,475.86
+ORD-50592,2024-10-05,Sneha Davis,sneha.davis592@shopper.org,(665) 577-3077,4532-0363-6866-4135,Furniture,West,Online,6,177.51,9.37,24.52,965.26
+ORD-50593,2025-10-28,Julia Reddy,julia.reddy593@shopper.org,(574) 723-3203,4532-4402-9792-4786,Furniture,East,Retail Store,5,108.7,13.2,20.55,471.76
+ORD-50594,2025-11-07,Neha Kumar,neha.kumar594@shopper.org,(726) 701-5133,4532-1354-2898-5462,Apparel,West,Online,11,39.57,9.46,7.84,394.09
+ORD-50595,2024-02-11,Fiona Kumar,fiona.kumar595@shopper.org,(727) 375-2275,4532-2442-7591-0100,Furniture,East,Enterprise B2B,4,204.0,7.7,26.1,753.17
+ORD-50596,2025-01-11,Karthik Smith,karthik.smith596@shopper.org,(494) 246-8760,4532-3711-8329-6635,Apparel,North,Online,6,117.43,4.58,11.52,672.31
+ORD-50597,2024-09-17,Julia Johnson,julia.johnson597@shopper.org,(805) 808-1079,4532-7036-0380-8104,Furniture,North,Retail Store,4,15.0,9.32,13.04,54.41
+ORD-50598,2024-02-09,Ethan Williams,ethan.williams598@shopper.org,(229) 246-9882,4532-5714-8981-8822,Electronics,North,Retail Store,5,115.76,10.69,12.67,516.93
+ORD-50599,2025-07-23,Hannah Miller,hannah.miller599@shopper.org,(752) 245-4707,4532-7614-4774-5197,Apparel,North,Retail Store,4,115.84,7.31,24.6,429.49
+ORD-50600,2024-04-04,Kavya Nair,kavya.nair600@shopper.org,(744) 736-7632,4532-5681-1416-2493,Electronics,North,Retail Store,7,42.59,4.6,20.54,284.42
+ORD-50601,2025-08-16,Neha Menon,neha.menon601@shopper.org,(365) 769-6526,4532-7145-5101-3704,Office Supplies,West,Retail Store,3,133.0,7.34,23.56,369.71
+ORD-50602,2025-04-29,Olivia Menon,olivia.menon602@shopper.org,(245) 394-4710,4532-6255-9070-2828,Office Supplies,East,Retail Store,6,120.41,5.93,21.8,679.62
+ORD-50603,2025-03-08,Sneha Wilson,sneha.wilson603@shopper.org,(875) 569-6613,4532-1588-8476-8313,Furniture,West,Online,5,81.28,0.0,20.57,406.4
+ORD-50604,2024-12-23,Julia Gupta,julia.gupta604@shopper.org,(533) 337-2174,4532-9260-6878-4532,Electronics,South,Online,6,109.27,5.8,29.73,617.59
+ORD-50605,2025-09-16,Liam Jinkala,liam.jinkala605@shopper.org,(840) 688-2669,4532-0510-3299-4461,Office Supplies,West,Retail Store,5,91.68,2.7,15.69,446.02
+ORD-50606,2025-05-30,Bob Menon,bob.menon606@shopper.org,(631) 797-5179,4532-5090-7464-1225,Office Supplies,South,Enterprise B2B,4,246.13,7.15,27.62,914.13
+ORD-50607,2024-05-07,Karthik Taylor,karthik.taylor607@shopper.org,(691) 848-7977,4532-3359-5143-9826,Office Supplies,South,Retail Store,6,98.78,6.77,13.24,552.56
+ORD-50608,2025-10-04,Olivia Davis,olivia.davis608@shopper.org,(390) 804-5466,4532-5236-5342-2006,Apparel,South,Online,3,47.57,10.75,23.66,127.37
+ORD-50609,2024-07-20,Liam Sharma,liam.sharma609@shopper.org,(560) 261-8876,4532-0888-9025-1626,Office Supplies,South,Retail Store,5,176.56,12.73,11.02,770.42
+ORD-50610,2025-08-08,Nikhil Nair,nikhil.nair610@shopper.org,(787) 780-8243,4532-1530-8329-2587,Furniture,West,Online,6,119.54,8.69,12.56,654.91
+ORD-50611,2025-03-28,Maya Reddy,maya.reddy611@shopper.org,(794) 722-7621,4532-5782-6542-0491,Furniture,West,Online,5,107.6,12.61,7.33,470.16
+ORD-50612,2024-05-16,Priya Anderson,priya.anderson612@shopper.org,(881) 394-4648,4532-0920-0229-0266,Office Supplies,East,Online,199,176.14,75.8,12.55,8482.55
+ORD-50613,2024-03-10,Aarav Williams,aarav.williams613@shopper.org,(619) 264-3438,4532-3067-6737-3574,Office Supplies,East,Retail Store,4,77.18,5.74,11.5,291.0
+ORD-50614,2025-05-14,Isaac Nair,isaac.nair614@shopper.org,(362) 408-1028,4532-0911-7932-7240,Electronics,East,Online,6,160.98,17.4,26.6,797.82
+ORD-50615,2025-01-11,Aarav Kumar,aarav.kumar615@shopper.org,(290) 699-8087,4532-9072-4034-4569,Electronics,North,Enterprise B2B,3,136.84,21.11,19.72,323.86
+ORD-50616,2025-01-16,Lucas Anderson,lucas.anderson616@shopper.org,(501) 247-7977,4532-6036-7118-9983,Furniture,West,Enterprise B2B,4,143.41,11.9,14.05,505.38
+ORD-50617,2025-07-22,Isaac Wilson,isaac.wilson617@shopper.org,(617) 226-2622,4532-7466-1923-3510,Apparel,South,Retail Store,5,134.82,7.77,19.66,621.72
+ORD-50618,2024-09-04,Ethan Patel,ethan.patel618@shopper.org,(898) 773-9324,4532-5094-4430-7754,Office Supplies,East,Enterprise B2B,5,61.67,5.34,34.26,291.88
+ORD-50619,2024-12-15,Aarav Wilson,aarav.wilson619@shopper.org,(793) 599-5972,4532-0319-2628-4633,Apparel,West,Enterprise B2B,8,94.47,7.22,20.48,701.19
+ORD-50620,2025-01-20,Priya Wilson,priya.wilson620@shopper.org,(309) 568-1642,4532-2537-5823-8996,Apparel,South,Enterprise B2B,8,117.26,8.08,11.66,862.28
+ORD-50621,2024-09-07,Maya Reddy,maya.reddy621@shopper.org,(343) 818-9733,4532-9056-6238-8973,Electronics,South,Online,5,74.51,8.82,10.28,339.69
+ORD-50622,2025-06-15,Siddharth Wilson,siddharth.wilson622@shopper.org,(227) 831-2260,4532-3930-8967-5399,Apparel,South,Online,7,84.53,8.92,22.19,538.93
+ORD-50623,2024-11-10,Divya Wilson,divya.wilson623@shopper.org,(521) 744-7384,4532-9017-3877-2977,Apparel,South,Retail Store,8,2589.49,13.1,661.37,18002.13
+ORD-50624,2024-08-06,Ananya Reddy,ananya.reddy624@shopper.org,(257) 428-1743,4532-8047-1992-7232,Apparel,North,Retail Store,5,120.75,7.6,15.27,557.87
+ORD-50625,2025-06-10,Fiona Jones,fiona.jones625@shopper.org,(689) 379-8954,4532-1718-5021-6373,Office Supplies,West,Retail Store,5,40.22,10.19,34.53,180.61
+ORD-50626,2025-11-24,Sophia Johnson,sophia.johnson626@shopper.org,(339) 627-1400,4532-5233-3047-4602,Apparel,East,Online,152,96.52,78.24,15.99,3192.42
+ORD-50627,2024-09-16,Kavya Kumar,kavya.kumar627@shopper.org,(303) 540-4948,4532-3297-2065-9806,Electronics,North,Online,5,74.37,5.28,28.86,352.22
+ORD-50628,2025-03-30,Noah Patel,noah.patel628@shopper.org,(235) 490-1477,4532-4773-0121-7971,Electronics,North,Online,8,97.57,7.2,20.18,724.36
+ORD-50629,2024-06-13,Fiona Patel,fiona.patel629@shopper.org,(801) 466-9756,4532-3353-4104-6992,Apparel,North,Retail Store,3,55.75,10.18,34.6,150.22
+ORD-50630,2025-01-21,Neha Jinkala,neha.jinkala630@shopper.org,(664) 584-6410,4532-4354-6571-6477,Apparel,South,Online,5,71.45,21.99,19.25,278.69
+ORD-50631,2024-12-20,Arjun Jones,arjun.jones631@shopper.org,(311) 255-4779,4532-9853-1998-8599,Furniture,East,Online,9,131.58,10.32,27.81,1062.01
+ORD-50632,2024-08-31,Noah Iyer,noah.iyer632@shopper.org,(415) 247-6286,4532-5552-6772-4674,Furniture,East,Enterprise B2B,3,128.95,4.29,24.51,370.25
+ORD-50633,2024-09-13,Noah Johnson,noah.johnson633@shopper.org,(535) 742-6269,4532-9410-4151-3130,Office Supplies,East,Enterprise B2B,5,117.53,7.66,19.31,542.64
+ORD-50634,2024-04-06,Ananya Johnson,ananya.johnson634@shopper.org,(513) 845-3606,4532-8281-2487-4424,Apparel,East,Retail Store,7,125.56,2.94,23.83,853.08
+ORD-50635,2025-08-13,Sneha Williams,sneha.williams635@shopper.org,(597) 594-6518,4532-3268-7859-2466,Furniture,North,Enterprise B2B,1,96.36,10.32,16.96,86.42
+ORD-50636,2025-03-06,Liam Wilson,liam.wilson636@shopper.org,(755) 261-5228,4532-3579-3244-0186,Electronics,West,Online,5,93.11,16.38,8.62,389.29
+ORD-50637,2025-09-27,Charlie Reddy,charlie.reddy637@shopper.org,(286) 564-1445,4532-3953-5204-5200,Furniture,East,Retail Store,2,3301.15,8.68,590.75,6029.22
+ORD-50638,2025-07-24,Priya Nair,priya.nair638@shopper.org,(764) 445-4885,4532-7233-8729-5062,Electronics,East,Online,4,79.94,6.61,12.79,298.62
+ORD-50639,2024-08-18,Neha Anderson,neha.anderson639@shopper.org,(583) 316-5018,4532-3416-3252-5249,Office Supplies,South,Enterprise B2B,7,149.02,9.9,7.08,939.87
+ORD-50640,2024-07-31,Ananya Taylor,ananya.taylor640@shopper.org,(627) 879-7482,4532-1778-5620-8900,Furniture,North,Retail Store,4,120.48,4.9,17.18,458.31
+ORD-50641,2024-04-30,Meera Johnson,meera.johnson641@shopper.org,(295) 730-9332,4532-9310-5845-2983,Apparel,West,Enterprise B2B,5,237.67,5.55,19.58,1122.4
+ORD-50642,2024-03-23,Liam Taylor,liam.taylor642@shopper.org,(323) 608-3110,4532-2995-0813-7376,Apparel,North,Retail Store,7,108.67,4.11,17.15,729.43
+ORD-50643,2024-07-07,Olivia Jones,olivia.jones643@shopper.org,(259) 629-8669,4532-6743-0672-9410,Electronics,East,Online,4,130.13,6.16,12.77,488.46
+ORD-50644,2024-05-20,Arjun Johnson,arjun.johnson644@shopper.org,(604) 408-3923,4532-7051-6735-0969,Electronics,East,Online,8,191.59,18.58,17.13,1247.94
+ORD-50645,2024-10-20,Charlie Miller,charlie.miller645@shopper.org,(812) 447-8252,4532-0562-2576-1916,Electronics,South,Enterprise B2B,3,123.85,5.39,27.41,351.52
+ORD-50646,2024-06-07,Alice Patel,alice.patel646@shopper.org,(452) 367-6076,4532-1965-2911-6381,Apparel,West,Retail Store,3,102.2,11.74,19.37,270.61
+ORD-50647,2025-08-07,Lucas Verma,lucas.verma647@shopper.org,(644) 563-2687,4532-4660-5620-9507,Apparel,East,Retail Store,7,5287.75,6.8,622.76,34497.28
+ORD-50648,2025-08-21,Nikhil Patel,nikhil.patel648@shopper.org,(622) 561-4621,4532-0089-4373-3230,Furniture,North,Retail Store,10,229.22,11.93,20.2,2018.74
+ORD-50649,2024-01-15,Sneha Wilson,sneha.wilson649@shopper.org,(870) 517-7437,4532-4590-8268-7937,Apparel,East,Enterprise B2B,4,80.06,4.98,14.71,304.29
+ORD-50650,2024-08-23,Divya Davis,divya.davis650@shopper.org,(702) 209-3523,4532-9681-4644-4648,Apparel,West,Online,6,166.56,4.13,12.57,958.09
+ORD-50651,2024-06-14,Neha Nair,neha.nair651@shopper.org,(863) 321-7152,4532-4515-1419-3097,Office Supplies,West,Retail Store,7,80.58,5.9,11.68,530.78
+ORD-50652,2025-07-05,Grace Menon,grace.menon652@shopper.org,(202) 715-4791,4532-4575-9546-8910,Office Supplies,South,Enterprise B2B,6,134.2,5.89,27.66,757.77
+ORD-50653,2024-06-11,Vikram Sharma,vikram.sharma653@shopper.org,(420) 479-2890,4532-7349-1749-2715,Apparel,West,Online,4,56.54,6.24,15.6,212.05
+ORD-50654,2025-05-13,Julia Williams,julia.williams654@shopper.org,(674) 349-4482,4532-8140-8127-6159,Apparel,South,Retail Store,5,132.16,10.95,20.54,588.44
+ORD-50655,2025-11-26,Neha Anderson,neha.anderson655@shopper.org,(339) 571-3470,4532-3809-3345-8916,Office Supplies,North,Enterprise B2B,12,190.05,11.78,11.59,2011.95
+ORD-50656,2024-01-22,Ananya Reddy,ananya.reddy656@shopper.org,(676) 231-7495,4532-9464-9714-2623,Office Supplies,West,Retail Store,7,142.21,7.27,20.74,923.1
+ORD-50657,2024-12-29,Vikram Patel,vikram.patel657@shopper.org,(335) 308-3914,4532-4467-2626-5956,Electronics,West,Online,4,107.35,7.42,8.71,397.54
+ORD-50658,2025-01-09,Divya Williams,divya.williams658@shopper.org,(796) 786-9672,4532-2071-7641-6337,Electronics,South,Online,5,209.35,0.15,14.79,1045.18
+ORD-50659,2025-07-31,Arjun Anderson,arjun.anderson659@shopper.org,(735) 673-1907,4532-4370-3518-0143,Apparel,East,Enterprise B2B,8,190.94,4.76,22.56,1454.81
+ORD-50660,2025-08-19,Ethan Wilson,ethan.wilson660@shopper.org,(317) 599-6647,4532-4183-7519-2062,Office Supplies,South,Enterprise B2B,3,144.54,8.21,17.51,398.02
+ORD-50661,2025-09-22,Aarav Williams,aarav.williams661@shopper.org,(390) 777-1098,4532-3514-9103-1726,Apparel,North,Online,4,109.38,3.71,18.93,421.29
+ORD-50662,2024-05-29,Isaac Nair,isaac.nair662@shopper.org,(443) 358-4553,4532-0445-6792-1710,Apparel,South,Enterprise B2B,7,120.35,10.98,26.91,749.95
+ORD-50663,2025-02-12,Ethan Smith,ethan.smith663@shopper.org,(229) 328-6651,4532-5965-7164-5296,Furniture,South,Enterprise B2B,6,85.42,1.66,26.61,504.01
+ORD-50664,2024-08-12,Aarav Jones,aarav.jones664@shopper.org,(493) 607-9232,4532-1908-7674-2469,Furniture,East,Enterprise B2B,3,65.52,8.82,7.84,179.22
+ORD-50665,2024-05-24,Aarav Menon,aarav.menon665@shopper.org,(252) 707-4146,4532-3633-9093-0635,Furniture,West,Retail Store,1,3661.97,0.0,706.65,3661.97
+ORD-50666,2025-11-05,Bob Wilson,bob.wilson666@shopper.org,(717) 357-7698,4532-1242-2403-1101,Furniture,West,Retail Store,4,98.09,7.08,10.6,364.58
+ORD-50667,2024-10-24,Maya Iyer,maya.iyer667@shopper.org,(314) 401-2187,4532-0382-4585-1679,Electronics,South,Retail Store,6,27.22,3.84,21.45,157.05
+ORD-50668,2024-12-05,Hannah Jones,hannah.jones668@shopper.org,(383) 500-8408,4532-7393-0958-4524,Furniture,West,Online,7,99.68,0.4,29.9,694.97
+ORD-50669,2025-03-10,Meera Iyer,meera.iyer669@shopper.org,(414) 800-3990,4532-2672-3544-1494,Furniture,North,Retail Store,4,15.0,10.8,33.35,53.52
+ORD-50670,2025-03-12,Alice Wilson,alice.wilson670@shopper.org,(211) 813-2898,4532-2726-7489-9707,Furniture,North,Retail Store,8,148.54,15.02,23.52,1009.83
+ORD-50671,2025-03-11,Lucas Johnson,lucas.johnson671@shopper.org,(310) 383-5668,4532-6096-8387-9529,Furniture,West,Retail Store,3,3267.22,12.65,700.01,8561.75
+ORD-50672,2025-05-26,Ethan Gupta,ethan.gupta672@shopper.org,(717) 263-2250,4532-0715-6911-2352,Office Supplies,North,Online,5,112.64,7.39,18.88,521.58
+ORD-50673,2025-01-14,Priya Davis,priya.davis673@shopper.org,(455) 461-1807,4532-9839-4125-1957,Furniture,North,Enterprise B2B,7,81.95,10.81,11.58,511.64
+ORD-50674,2024-12-31,Noah Miller,noah.miller674@shopper.org,(209) 809-1259,4532-7479-6566-8853,Electronics,South,Retail Store,3,15.0,4.95,11.39,42.77
+ORD-50675,2024-03-29,Sneha Reddy,sneha.reddy675@shopper.org,(843) 625-4887,4532-7781-7725-8944,Furniture,South,Retail Store,4,84.94,7.25,16.25,315.13
+ORD-50676,2024-07-07,Priya Jones,priya.jones676@shopper.org,(679) 293-8854,4532-4659-5373-9525,Furniture,North,Retail Store,5,167.15,11.95,17.76,735.88
+ORD-50677,2024-02-07,Ananya Anderson,ananya.anderson677@shopper.org,(481) 244-2467,4532-9512-8403-3886,Office Supplies,North,Retail Store,3,112.06,11.88,24.44,296.24
+ORD-50678,2024-07-22,Neha Johnson,neha.johnson678@shopper.org,(498) 644-5965,4532-2068-2849-7695,Furniture,East,Retail Store,7,133.09,1.25,19.16,919.98
+ORD-50679,2024-05-29,Vikram Sharma,vikram.sharma679@shopper.org,(533) 883-6243,4532-8225-5492-8388,Furniture,West,Online,9,136.79,0.0,23.96,1231.11
+ORD-50680,2025-09-04,Fiona Anderson,fiona.anderson680@shopper.org,(587) 853-2967,4532-7890-0886-6136,Furniture,West,Enterprise B2B,8,134.28,12.81,7.23,936.63
+ORD-50681,2025-06-06,Alice Jones,alice.jones681@shopper.org,(675) 205-4829,4532-1479-9794-6635,Furniture,North,Retail Store,7,131.08,5.19,17.93,869.94
+ORD-50682,2025-06-18,Grace Iyer,grace.iyer682@shopper.org,(698) 593-8621,4532-0642-3823-9045,Electronics,West,Retail Store,7,128.48,5.09,39.22,853.58
+ORD-50683,2024-02-26,Noah Williams,noah.williams683@shopper.org,(568) 898-6527,4532-4116-7034-8190,Office Supplies,South,Retail Store,4,123.13,7.76,18.81,454.3
+ORD-50684,2024-03-28,Nikhil Brown,nikhil.brown684@shopper.org,(263) 618-2208,4532-9691-9838-6943,Office Supplies,North,Retail Store,4,137.96,14.9,7.0,469.62
+ORD-50685,2024-10-30,Priya Johnson,priya.johnson685@shopper.org,(535) 283-4915,4532-7797-4891-3637,Apparel,East,Retail Store,5,137.27,9.51,10.01,621.08
+ORD-50686,2024-01-09,Bob Davis,bob.davis686@shopper.org,(241) 687-8342,4532-0245-7495-8590,Electronics,South,Online,7,64.58,10.05,18.11,406.63
+ORD-50687,2025-08-13,Maya Kumar,maya.kumar687@shopper.org,(388) 424-3187,4532-5217-1782-9430,Office Supplies,East,Online,4,121.9,8.23,19.85,447.47
+ORD-50688,2024-10-26,Meera Miller,meera.miller688@shopper.org,(577) 585-5115,4532-4473-5352-7288,Furniture,South,Enterprise B2B,4,56.79,15.33,21.78,192.34
+ORD-50689,2025-11-17,Lucas Verma,lucas.verma689@shopper.org,(464) 355-2077,4532-6256-9533-1531,Office Supplies,East,Enterprise B2B,4,188.96,3.29,13.22,730.97
+ORD-50690,2025-07-21,Vikram Iyer,vikram.iyer690@shopper.org,(824) 674-1980,4532-5110-4801-4554,Office Supplies,South,Enterprise B2B,6,96.12,10.52,2.41,516.05
+ORD-50691,2024-09-15,Rohan Wilson,rohan.wilson691@shopper.org,(398) 729-7807,4532-5306-9823-3009,Furniture,South,Enterprise B2B,8,87.91,1.57,0.72,692.24
+ORD-50692,2025-04-19,Meera Reddy,meera.reddy692@shopper.org,(492) 428-2943,4532-9447-1769-8656,Electronics,South,Retail Store,6,30.92,15.1,17.92,157.51
+ORD-50693,2025-03-07,Priya Smith,priya.smith693@shopper.org,(491) 611-9779,4532-7357-8479-0180,Apparel,East,Enterprise B2B,4,53.59,8.93,20.22,195.22
+ORD-50694,2024-12-02,Vikram Verma,vikram.verma694@shopper.org,(397) 590-6826,4532-2386-2580-4146,Office Supplies,North,Retail Store,163,57.81,80.05,12.21,1879.89
+ORD-50695,2025-06-22,Divya Patel,divya.patel695@shopper.org,(850) 329-7968,4532-5496-6200-4253,Apparel,South,Retail Store,2,2857.3,9.02,635.45,5199.14
+ORD-50696,2025-11-25,Charlie Williams,charlie.williams696@shopper.org,(288) 227-8106,4532-5185-5334-5133,Electronics,North,Retail Store,4,139.95,13.15,11.87,486.19
+ORD-50697,2025-06-29,Julia Iyer,julia.iyer697@shopper.org,(452) 421-4667,4532-8892-7573-9576,Office Supplies,West,Enterprise B2B,5,15.22,19.07,23.16,61.59
+ORD-50698,2025-08-03,Maya Miller,maya.miller698@shopper.org,(473) 819-3654,4532-3098-1630-6058,Furniture,East,Online,5,160.7,0.0,11.1,803.5
+ORD-50699,2025-07-26,Divya Williams,divya.williams699@shopper.org,(611) 433-8544,4532-2747-6505-2766,Furniture,South,Retail Store,3,208.49,12.14,14.18,549.54
+ORD-50700,2025-09-25,Vikram Gupta,vikram.gupta700@shopper.org,(587) 572-7803,4532-6054-8862-8004,Office Supplies,South,Enterprise B2B,3,167.76,5.03,26.79,477.97
+ORD-50701,2024-05-14,Olivia Davis,olivia.davis701@shopper.org,(619) 299-1738,4532-1261-8587-1680,Apparel,North,Retail Store,4,153.21,10.67,13.19,547.45
+ORD-50702,2024-12-06,Fiona Sharma,fiona.sharma702@shopper.org,(669) 575-6322,4532-9730-2970-3219,Electronics,East,Retail Store,5,77.93,8.29,18.01,357.35
+ORD-50703,2025-05-22,Rohan Wilson,rohan.wilson703@shopper.org,(549) 561-8760,4532-9066-3000-2241,Electronics,South,Enterprise B2B,1,146.23,11.69,5.67,129.14
+ORD-50704,2025-05-29,Charlie Taylor,charlie.taylor704@shopper.org,(422) 235-3468,4532-5928-1167-1325,Furniture,South,Online,6,143.82,10.14,13.93,775.42
+ORD-50705,2025-05-01,Diana Gupta,diana.gupta705@shopper.org,(375) 563-2567,4532-3298-0141-6373,Electronics,North,Retail Store,7,93.71,5.74,26.14,618.32
+ORD-50706,2025-04-22,Olivia Menon,olivia.menon706@shopper.org,(220) 300-1916,4532-6439-2641-8647,Furniture,North,Retail Store,4,120.69,10.17,7.7,433.66
+ORD-50707,2025-10-07,Karthik Sharma,karthik.sharma707@shopper.org,(266) 610-3445,4532-4308-9475-6608,Electronics,East,Online,2,140.27,14.44,27.43,240.03
+ORD-50708,2025-07-10,Grace Jinkala,grace.jinkala708@shopper.org,(382) 538-1809,4532-0043-7666-1725,Furniture,South,Retail Store,4,195.93,10.66,15.2,700.18
+ORD-50709,2024-06-17,Priya Nair,priya.nair709@shopper.org,(875) 577-2723,4532-1955-9763-6445,Apparel,North,Retail Store,4,113.86,8.91,19.58,414.86
+ORD-50710,2025-11-30,Julia Iyer,julia.iyer710@shopper.org,(496) 342-3597,4532-8758-6692-8264,Office Supplies,West,Retail Store,7,171.38,12.43,31.03,1050.54
+ORD-50711,2024-09-12,Hannah Davis,hannah.davis711@shopper.org,(554) 636-8563,4532-8300-8583-3712,Office Supplies,West,Online,5,109.07,11.23,9.6,484.11
+ORD-50712,2024-05-24,Ethan Johnson,ethan.johnson712@shopper.org,(528) 647-5056,4532-4446-4810-5517,Apparel,West,Enterprise B2B,6,97.09,10.83,18.63,519.45
+ORD-50713,2024-05-19,Ethan Gupta,ethan.gupta713@shopper.org,(615) 510-3606,4532-9756-1643-3720,Furniture,North,Online,7,189.91,2.83,12.75,1291.75
+ORD-50714,2024-09-10,Hannah Reddy,hannah.reddy714@shopper.org,(898) 864-5571,4532-6045-9919-6076,Office Supplies,West,Online,143,120.0,93.4,17.9,1132.56
+ORD-50715,2025-11-05,Meera Miller,meera.miller715@shopper.org,(746) 631-9322,4532-7138-2568-2237,Office Supplies,South,Enterprise B2B,4,75.89,9.99,18.08,273.23
+ORD-50716,2025-10-08,Fiona Williams,fiona.williams716@shopper.org,(737) 519-5753,4532-5727-5744-9829,Apparel,South,Retail Store,10,193.52,8.51,21.05,1770.51
+ORD-50717,2024-07-30,Meera Verma,meera.verma717@shopper.org,(709) 654-2330,4532-6481-3053-3610,Electronics,East,Online,4,106.06,8.96,3.54,386.23
+ORD-50718,2024-03-13,Fiona Taylor,fiona.taylor718@shopper.org,(742) 514-3999,4532-9950-8938-2063,Office Supplies,East,Retail Store,7,112.71,4.64,16.25,752.36
+ORD-50719,2025-04-21,Ethan Menon,ethan.menon719@shopper.org,(439) 574-3691,4532-7909-1857-6781,Electronics,West,Enterprise B2B,8,21.51,1.97,32.15,168.69
+ORD-50720,2025-02-09,Rohan Davis,rohan.davis720@shopper.org,(873) 458-8807,4532-5403-7086-3163,Office Supplies,East,Online,3,83.73,18.69,21.45,204.24
+ORD-50721,2025-01-11,Olivia Iyer,olivia.iyer721@shopper.org,(894) 805-7787,4532-1250-5451-4934,Electronics,North,Enterprise B2B,3,116.74,11.8,23.99,308.89
+ORD-50722,2025-07-21,Alice Verma,alice.verma722@shopper.org,(886) 549-1330,4532-5244-4620-3364,Apparel,South,Retail Store,5,67.73,6.18,15.93,317.72
+ORD-50723,2024-02-06,Nikhil Kumar,nikhil.kumar723@shopper.org,(577) 208-3266,4532-7125-8926-9645,Furniture,North,Enterprise B2B,3,146.65,11.29,20.58,390.28
+ORD-50724,2024-05-23,Divya Davis,divya.davis724@shopper.org,(807) 516-1942,4532-3830-2607-1026,Electronics,East,Online,4,116.42,3.88,16.41,447.61
+ORD-50725,2025-11-06,Ananya Sharma,ananya.sharma725@shopper.org,(755) 262-6147,4532-2621-3627-6891,Apparel,East,Online,6,125.64,2.11,24.25,737.93
+ORD-50726,2024-01-11,Noah Wilson,noah.wilson726@shopper.org,(258) 391-7936,4532-0062-7427-7660,Apparel,South,Enterprise B2B,3,164.62,8.64,22.87,451.19
+ORD-50727,2024-08-07,Karthik Gupta,karthik.gupta727@shopper.org,(320) 627-2627,4532-8352-2479-7900,Office Supplies,East,Enterprise B2B,5,66.01,7.21,19.92,306.25
+ORD-50728,2024-08-13,Arjun Sharma,arjun.sharma728@shopper.org,(227) 315-4215,4532-1890-1348-6022,Electronics,North,Enterprise B2B,7,170.49,12.45,22.7,1044.85
+ORD-50729,2024-01-31,Grace Davis,grace.davis729@shopper.org,(403) 880-7324,4532-2134-9746-5979,Electronics,West,Retail Store,6,44.61,18.49,4.58,218.17
+ORD-50730,2025-01-18,Julia Williams,julia.williams730@shopper.org,(636) 346-6408,4532-1562-2555-5860,Electronics,West,Enterprise B2B,5,169.56,11.08,14.67,753.86
+ORD-50731,2024-12-10,Maya Iyer,maya.iyer731@shopper.org,(824) 697-3764,4532-5362-1295-1414,Electronics,West,Retail Store,7,140.5,10.57,16.26,879.54
+ORD-50732,2025-10-29,Meera Kumar,meera.kumar732@shopper.org,(697) 891-4387,4532-4833-1374-6023,Electronics,North,Online,3,129.21,13.1,9.2,336.85
+ORD-50733,2025-11-26,Ethan Patel,ethan.patel733@shopper.org,(871) 870-6265,4532-0389-0246-6753,Apparel,East,Online,3,124.39,2.66,17.11,363.24
+ORD-50734,2024-04-09,Meera Iyer,meera.iyer734@shopper.org,(598) 752-1084,4532-0812-3128-9967,Furniture,West,Enterprise B2B,7,152.99,4.14,23.42,1026.59
+ORD-50735,2024-06-26,Liam Smith,liam.smith735@shopper.org,(469) 612-9801,4532-8006-2567-0353,Apparel,West,Enterprise B2B,6,115.35,12.19,3.07,607.73
+ORD-50736,2024-04-11,Ananya Kumar,ananya.kumar736@shopper.org,(556) 329-6917,4532-3254-1585-9685,Electronics,North,Retail Store,140,187.2,79.73,21.73,5312.36
+ORD-50737,2025-03-27,Vikram Verma,vikram.verma737@shopper.org,(278) 830-8133,4532-1418-7465-7530,Office Supplies,West,Retail Store,5,168.92,5.4,15.26,798.99
+ORD-50738,2025-10-21,Sophia Smith,sophia.smith738@shopper.org,(471) 436-1488,4532-4192-2358-3155,Apparel,North,Retail Store,6,83.92,9.49,30.17,455.74
+ORD-50739,2024-10-02,Bob Patel,bob.patel739@shopper.org,(518) 876-9686,4532-0017-9474-1956,Apparel,East,Enterprise B2B,4,212.97,12.68,11.79,743.86
+ORD-50740,2025-05-04,Fiona Sharma,fiona.sharma740@shopper.org,(755) 626-7264,4532-4530-9974-0623,Apparel,North,Online,10,158.16,0.0,13.94,1581.6
+ORD-50741,2024-09-10,Hannah Verma,hannah.verma741@shopper.org,(796) 257-9922,4532-1345-6541-5623,Electronics,North,Online,6,76.88,2.39,20.18,450.26
+ORD-50742,2024-02-28,Liam Miller,liam.miller742@shopper.org,(620) 217-1645,4532-8449-1780-0963,Electronics,North,Online,5,144.26,13.45,14.18,624.29
+ORD-50743,2025-05-16,Kavya Wilson,kavya.wilson743@shopper.org,(271) 592-1792,4532-9755-9219-1607,Office Supplies,East,Online,7,95.15,9.18,15.59,604.91
+ORD-50744,2024-05-07,Nikhil Brown,nikhil.brown744@shopper.org,(229) 280-8060,4532-0444-0008-5145,Furniture,East,Enterprise B2B,3,121.77,7.26,15.84,338.79
+ORD-50745,2025-03-24,Charlie Brown,charlie.brown745@shopper.org,(517) 250-6759,4532-7477-7965-7233,Furniture,West,Enterprise B2B,3,50.75,18.51,31.0,124.07
+ORD-50746,2024-04-25,Divya Jinkala,divya.jinkala746@shopper.org,(656) 510-8042,4532-9109-9804-8812,Office Supplies,West,Retail Store,5,139.23,13.12,21.04,604.82
+ORD-50747,2025-11-03,Vikram Nair,vikram.nair747@shopper.org,(229) 251-1558,4532-7864-8373-0449,Electronics,North,Online,5,92.35,3.96,18.02,443.46
+ORD-50748,2025-10-19,Bob Sharma,bob.sharma748@shopper.org,(246) 747-2196,4532-9534-3599-9825,Electronics,West,Enterprise B2B,5,190.97,7.14,10.86,886.67
+ORD-50749,2025-05-06,Ananya Miller,ananya.miller749@shopper.org,(571) 700-3725,4532-2963-0518-1003,Office Supplies,West,Online,4,131.21,6.89,22.51,488.68
+ORD-50750,2024-01-03,Sophia Gupta,sophia.gupta750@shopper.org,(504) 713-5951,4532-1149-0874-5795,Apparel,South,Retail Store,4,201.29,14.29,16.27,690.1
+ORD-50751,2024-04-17,Noah Jinkala,noah.jinkala751@shopper.org,(759) 267-3020,4532-7122-5389-1690,Electronics,North,Online,4,140.54,6.58,19.21,525.17
+ORD-50752,2025-08-04,Maya Sharma,maya.sharma752@shopper.org,(620) 210-6385,4532-6374-3046-9542,Furniture,South,Enterprise B2B,6,147.44,9.25,31.55,802.81
+ORD-50753,2025-09-05,Nikhil Menon,nikhil.menon753@shopper.org,(354) 560-3320,4532-2299-5040-7977,Furniture,South,Retail Store,5,93.04,6.32,0.0,435.8
+ORD-50754,2024-01-14,Liam Brown,liam.brown754@shopper.org,(857) 668-4900,4532-5882-5074-7402,Electronics,North,Enterprise B2B,3,142.53,6.16,22.96,401.25
+ORD-50755,2025-06-25,Neha Miller,neha.miller755@shopper.org,(338) 249-1686,4532-3184-6732-7206,Furniture,East,Retail Store,6,99.99,5.89,4.2,564.6
+ORD-50756,2024-06-15,Sneha Taylor,sneha.taylor756@shopper.org,(275) 711-4752,4532-9713-1726-5057,Apparel,West,Retail Store,4,88.15,8.9,17.33,321.22
+ORD-50757,2025-02-16,Olivia Miller,olivia.miller757@shopper.org,(898) 741-9207,4532-3584-8892-0985,Electronics,South,Retail Store,6,147.83,9.32,25.84,804.31
+ORD-50758,2025-07-30,Liam Smith,liam.smith758@shopper.org,(759) 611-6664,4532-5149-5447-8524,Apparel,West,Enterprise B2B,3,30.48,10.83,20.27,81.54
+ORD-50759,2025-07-20,Rohan Wilson,rohan.wilson759@shopper.org,(437) 229-9147,4532-6506-3964-8949,Electronics,North,Enterprise B2B,5,94.64,9.68,23.6,427.39
+ORD-50760,2024-05-31,Liam Brown,liam.brown760@shopper.org,(264) 561-1195,4532-5922-9375-3286,Furniture,East,Online,3,96.22,1.1,20.56,285.48
+ORD-50761,2024-03-06,Vikram Patel,vikram.patel761@shopper.org,(701) 405-7925,4532-9658-8972-1885,Office Supplies,West,Enterprise B2B,5,155.94,7.92,7.43,717.95
+ORD-50762,2025-11-16,Ananya Smith,ananya.smith762@shopper.org,(799) 395-3084,4532-9334-9056-7857,Apparel,East,Online,4,78.32,4.8,21.83,298.24
+ORD-50763,2024-05-26,Kavya Reddy,kavya.reddy763@shopper.org,(634) 446-6946,4532-4368-3640-8729,Furniture,East,Enterprise B2B,5,99.86,0.0,15.45,499.3
+ORD-50764,2025-05-01,Kavya Menon,kavya.menon764@shopper.org,(746) 698-2254,4532-6333-3650-1272,Apparel,East,Enterprise B2B,5,55.03,4.79,16.36,261.97
+ORD-50765,2025-06-17,Lucas Reddy,lucas.reddy765@shopper.org,(874) 603-1829,4532-5362-0033-9929,Office Supplies,North,Retail Store,6,59.53,4.62,16.59,340.68
+ORD-50766,2024-12-04,Julia Williams,julia.williams766@shopper.org,(449) 810-5144,4532-8572-7453-2946,Electronics,South,Online,4,77.5,2.43,15.76,302.47
+ORD-50767,2025-08-01,Bob Jones,bob.jones767@shopper.org,(485) 461-1243,4532-0232-7731-5728,Office Supplies,East,Enterprise B2B,3,82.09,6.51,26.97,230.24
+ORD-50768,2024-02-22,Siddharth Anderson,siddharth.anderson768@shopper.org,(843) 651-1198,4532-6700-9968-0190,Apparel,West,Enterprise B2B,5,53.01,11.08,11.17,235.68
+ORD-50769,2024-05-15,Divya Reddy,divya.reddy769@shopper.org,(457) 723-3022,4532-2114-3271-6134,Furniture,North,Retail Store,6,126.52,15.7,22.17,639.94
+ORD-50770,2024-01-30,Priya Jones,priya.jones770@shopper.org,(657) 354-3516,4532-6694-0339-3409,Electronics,North,Enterprise B2B,2,76.65,6.33,18.03,143.6
+ORD-50771,2025-10-05,Julia Miller,julia.miller771@shopper.org,(568) 402-1554,4532-4587-7662-8223,Apparel,East,Enterprise B2B,6,148.37,9.68,13.73,804.05
+ORD-50772,2024-10-04,Nikhil Verma,nikhil.verma772@shopper.org,(532) 373-1945,4532-1150-5010-1653,Electronics,East,Enterprise B2B,12,214.09,3.92,11.04,2468.37
+ORD-50773,2024-09-04,Bob Gupta,bob.gupta773@shopper.org,(819) 812-1767,4532-4811-1400-3818,Office Supplies,West,Enterprise B2B,5,131.49,11.87,35.44,579.41
+ORD-50774,2024-08-06,Isaac Brown,isaac.brown774@shopper.org,(246) 553-2545,4532-0541-6993-4011,Electronics,East,Online,153,91.07,79.36,12.42,2875.92
+ORD-50775,2024-12-22,Grace Smith,grace.smith775@shopper.org,(701) 710-1194,4532-0073-1779-8266,Furniture,West,Enterprise B2B,4,105.19,9.7,17.47,379.95
+ORD-50776,2025-10-02,Rohan Williams,rohan.williams776@shopper.org,(738) 801-9882,4532-6628-8422-5455,Furniture,South,Online,7,174.95,7.89,13.27,1128.03
+ORD-50777,2025-05-24,Liam Kumar,liam.kumar777@shopper.org,(593) 344-6847,4532-9966-0814-0206,Furniture,West,Enterprise B2B,3,91.44,15.39,19.78,232.1
+ORD-50778,2024-11-14,Karthik Taylor,karthik.taylor778@shopper.org,(232) 709-6050,4532-0215-6080-1347,Apparel,East,Retail Store,7,201.38,10.2,25.04,1265.87
+ORD-50779,2024-03-04,Kavya Sharma,kavya.sharma779@shopper.org,(603) 383-6245,4532-9571-7713-2008,Electronics,West,Retail Store,4,119.54,12.06,18.54,420.49
+ORD-50780,2024-07-05,Rohan Nair,rohan.nair780@shopper.org,(721) 557-3151,4532-0792-5160-5633,Electronics,North,Online,3,174.2,15.89,25.42,439.56
+ORD-50781,2024-10-08,Ethan Wilson,ethan.wilson781@shopper.org,(678) 401-7715,4532-0898-0676-5501,Apparel,North,Enterprise B2B,4,140.58,0.38,7.6,560.18
+ORD-50782,2024-02-07,Kavya Anderson,kavya.anderson782@shopper.org,(805) 213-7858,4532-1844-0296-0422,Furniture,East,Online,6,65.36,6.26,23.09,367.61
+ORD-50783,2025-04-16,Charlie Verma,charlie.verma783@shopper.org,(423) 597-6644,4532-4846-5498-9032,Office Supplies,North,Online,8,126.25,11.39,1.53,894.96
+ORD-50784,2024-04-06,Divya Patel,divya.patel784@shopper.org,(873) 666-1236,4532-6359-7068-6954,Electronics,North,Enterprise B2B,4,96.41,2.61,16.11,375.57
+ORD-50785,2024-09-30,Sophia Smith,sophia.smith785@shopper.org,(770) 247-3218,4532-5275-1408-5373,Apparel,South,Online,6,65.42,3.6,23.22,378.39
+ORD-50786,2024-09-04,Sophia Kumar,sophia.kumar786@shopper.org,(203) 781-8139,4532-8867-1688-7634,Electronics,North,Retail Store,8,213.17,2.63,11.24,1660.51
+ORD-50787,2024-09-16,Isaac Iyer,isaac.iyer787@shopper.org,(397) 684-1018,4532-3678-8748-3420,Electronics,South,Enterprise B2B,5,4220.46,8.33,479.01,19344.48
+ORD-50788,2025-01-05,Karthik Jones,karthik.jones788@shopper.org,(418) 683-1548,4532-2402-3690-2426,Office Supplies,East,Retail Store,5,139.65,4.09,7.35,669.69
+ORD-50789,2025-08-25,Nikhil Iyer,nikhil.iyer789@shopper.org,(229) 531-4479,4532-5673-1112-6350,Electronics,West,Online,4,79.88,9.38,22.87,289.55
+ORD-50790,2025-03-18,Hannah Miller,hannah.miller790@shopper.org,(399) 657-9390,4532-5286-6126-4621,Office Supplies,North,Online,3,156.85,6.83,20.72,438.41
+ORD-50791,2025-11-13,Ethan Nair,ethan.nair791@shopper.org,(505) 533-7396,4532-3659-2146-2152,Office Supplies,West,Retail Store,9,75.32,7.15,9.95,629.41
+ORD-50792,2025-05-20,Bob Anderson,bob.anderson792@shopper.org,(553) 294-4129,4532-1455-8923-6563,Furniture,West,Enterprise B2B,7,147.95,15.15,25.88,878.75
+ORD-50793,2024-05-25,Ethan Verma,ethan.verma793@shopper.org,(630) 703-4666,4532-2305-5375-1662,Furniture,East,Online,6,144.84,3.07,28.24,842.36
+ORD-50794,2025-10-13,Ethan Jinkala,ethan.jinkala794@shopper.org,(869) 434-7101,4532-1221-1306-6956,Electronics,West,Online,3,96.3,4.02,24.24,277.29
+ORD-50795,2025-10-17,Julia Verma,julia.verma795@shopper.org,(468) 655-5607,4532-2990-8326-7333,Office Supplies,East,Online,6,136.2,13.87,18.1,703.85
+ORD-50796,2025-03-12,Divya Johnson,divya.johnson796@shopper.org,(328) 757-6234,4532-1579-7359-5652,Apparel,North,Enterprise B2B,5,142.81,5.05,18.22,677.99
+ORD-50797,2024-11-22,Hannah Iyer,hannah.iyer797@shopper.org,(600) 313-8602,4532-4075-5600-0707,Furniture,East,Retail Store,4,3830.06,12.61,482.78,13388.36
+ORD-50798,2024-01-10,Grace Kumar,grace.kumar798@shopper.org,(394) 791-1882,4532-2625-9993-7328,Apparel,West,Online,4,90.87,3.51,21.64,350.72
+ORD-50799,2025-05-25,Aarav Davis,aarav.davis799@shopper.org,(211) 505-1585,4532-5162-3227-7107,Apparel,North,Retail Store,5,73.73,1.55,23.86,362.94

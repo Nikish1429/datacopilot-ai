@@ -1,0 +1,341 @@
+{
+  "generated_at": "2026-12-23T19:34:22.952433+00:00",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  },
+  "ingestion_speed": [
+    {
+      "rows": 10000,
+      "polars_ms": 0.83,
+      "pandas_ms": 0.92,
+      "speedup_x": 1.1
+    },
+    {
+      "rows": 50000,
+      "polars_ms": 1.42,
+      "pandas_ms": 3.23,
+      "speedup_x": 2.27
+    },
+    {
+      "rows": 100000,
+      "polars_ms": 1.94,
+      "pandas_ms": 6.91,
+      "speedup_x": 3.57
+    },
+    {
+      "rows": 250000,
+      "polars_ms": 3.77,
+      "pandas_ms": 8.31,
+      "speedup_x": 2.2
+    }
+  ],
+  "pii_masking": {
+    "mode": "regex",
+    "rows_evaluated": 400,
+    "elapsed_ms": 7.72,
+    "rows_per_sec": 51838.7,
+    "total_masked": 1800,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "micro_f1": 1.0,
+    "macro_f1": 1.0,
+    "per_entity": [
+      {
+        "entity": "CREDIT_CARD",
+        "tp": 200,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "EMAIL_ADDRESS",
+        "tp": 400,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "IBAN",
+        "tp": 200,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "IP_ADDRESS",
+        "tp": 200,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "PERSON",
+        "tp": 400,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "PHONE_NUMBER",
+        "tp": 200,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "entity": "US_SSN",
+        "tp": 200,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    ]
+  },
+  "anomaly_detectors": [
+    {
+      "detector": "IForest",
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "f1": 1.0,
+      "precision_at_k": 1.0,
+      "elapsed_ms": 206.88,
+      "explanation_method": "SHAP TreeExplainer (exact)"
+    },
+    {
+      "detector": "ECOD",
+      "roc_auc": 0.9725,
+      "pr_auc": 0.7135,
+      "f1": 0.64,
+      "precision_at_k": 0.64,
+      "elapsed_ms": 124.02,
+      "explanation_method": "SHAP Marginal Perturbation"
+    },
+    {
+      "detector": "HBOS",
+      "roc_auc": 0.9987,
+      "pr_auc": 0.972,
+      "f1": 0.92,
+      "precision_at_k": 0.92,
+      "elapsed_ms": 577.45,
+      "explanation_method": "SHAP Marginal Perturbation"
+    },
+    {
+      "detector": "LOF",
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "f1": 1.0,
+      "precision_at_k": 1.0,
+      "elapsed_ms": 5.31,
+      "explanation_method": "SHAP Marginal Perturbation"
+    },
+    {
+      "detector": "Ensemble",
+      "roc_auc": 0.9998,
+      "pr_auc": 0.9969,
+      "f1": 0.96,
+      "precision_at_k": 0.96,
+      "elapsed_ms": 209.8,
+      "explanation_method": "SHAP TreeExplainer (exact)"
+    }
+  ],
+  "powerbi_codegen": {
+    "total_queries": 20,
+    "dax_valid_count": 20,
+    "m_valid_count": 20,
+    "dax_valid_rate_pct": 100.0,
+    "m_valid_rate_pct": 100.0,
+    "pii_leaks": 0,
+    "queries": [
+      {
+        "table": "HR_Payroll",
+        "question": "What is the total salary by department?",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "salary"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Show average bonus per region",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "bonus"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Median tenure years across departments",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "tenure_years"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Maximum salary in the company",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "salary"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Minimum performance score by region",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "performance_score"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "How many employees are there?",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": []
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Salary percentage share by department",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "department",
+          "salary"
+        ]
+      },
+      {
+        "table": "HR_Payroll",
+        "question": "Count unusually high salary outliers",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": []
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Total revenue by category",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "revenue"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Revenue YTD over order_date",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "order_date",
+          "revenue"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Year-over-year growth % for revenue",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "order_date",
+          "revenue"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Top 5 category by total revenue",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "category",
+          "revenue"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Average discount pct by sales channel",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "discount_pct"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Percentage share of revenue by region",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "region",
+          "revenue"
+        ]
+      },
+      {
+        "table": "Retail_Sales",
+        "question": "Count anomalous quantity orders",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": []
+      },
+      {
+        "table": "Banking_Tx",
+        "question": "Total amount by merchant category",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "amount"
+        ]
+      },
+      {
+        "table": "Banking_Tx",
+        "question": "Average velocity score by country",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "velocity_score"
+        ]
+      },
+      {
+        "table": "Banking_Tx",
+        "question": "Maximum transaction amount",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": [
+          "amount"
+        ]
+      },
+      {
+        "table": "Banking_Tx",
+        "question": "Count suspicious outlier transactions",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": []
+      },
+      {
+        "table": "Banking_Tx",
+        "question": "Amount percentage share by country",
+        "dax_valid": true,
+        "m_valid": true,
+        "referenced_cols": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+# ==============================================================================
+# DataCopilot AI — Air-Gapped Local Stack (Streamlit + Ollama)
+#
+# The `airgap_net` bridge sets `internal: true`, enforcing ZERO outbound
+# internet egress at the container network level.
+#
+# Usage:
+#   1. First-time model pull (requires internet once):
+#        docker compose --profile setup up ollama-pull
+#   2. Air-gapped offline launch:
+#        docker compose up -d
+#   3. Open: http://localhost:8501
+# ==============================================================================
+
+services:
+  datacopilot-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        INSTALL_PRESIDIO: "false"
+    container_name: datacopilot-app
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      - DATACOPILOT_AIRGAP=true
+      - OLLAMA_HOST=http://ollama:11434
+      - OLLAMA_MODEL=llama3
+      - DATACOPILOT_AUDIT_DB=/app/data/audit_log.sqlite
+    volumes:
+      - audit_data:/app/data
+    depends_on:
+      - ollama
+    networks:
+      - airgap_net
+      - host_ui
+    security_opt:
+      - no-new-privileges:true
+    read_only: false
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: datacopilot-ollama
+    restart: unless-stopped
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      - airgap_net
+    security_opt:
+      - no-new-privileges:true
+
+  # Optional one-time model download helper (use: --profile setup)
+  ollama-pull:
+    image: ollama/ollama:latest
+    profiles: ["setup"]
+    depends_on:
+      - ollama
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "ollama pull llama3 && ollama pull mistral"]
+    networks:
+      - airgap_net
+      - setup_egress
+
+networks:
+  # Enforces zero cloud egress between app & local LLM
+  airgap_net:
+    driver: bridge
+    internal: true
+  # Exposes localhost:8501 only to the operator's host machine
+  host_ui:
+    driver: bridge
+  # Only attached during one-time `--profile setup` model download
+  setup_egress:
+    driver: bridge
+
+volumes:
+  ollama_models:
+  audit_data:

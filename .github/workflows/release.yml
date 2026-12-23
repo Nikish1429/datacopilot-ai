@@ -1,0 +1,27 @@
+name: Release Bundle
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package release archive
+        run: |
+          tar -czf datacopilot-ai-${{ github.ref_name }}.tar.gz \
+            src benchmarks data paper app.py Dockerfile docker-compose.yml \
+            requirements.txt requirements-lite.txt pyproject.toml README.md \
+            LICENSE CITATION.cff
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: datacopilot-ai-${{ github.ref_name }}.tar.gz

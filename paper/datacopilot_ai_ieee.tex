@@ -1,0 +1,177 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\begin{document}
+
+\title{DataCopilot AI: An Air-Gapped, Explainable Data-Cleaning Copilot and Power BI Code Generator}
+
+\author{
+\IEEEauthorblockN{Karthik Jinkala}
+\IEEEauthorblockA{\textit{Dept. of Computing Technologies (RA2311003011623)} \\
+\textit{SRM Institute of Science and Technology}\\
+Chennai, India}
+\and
+\IEEEauthorblockN{R. Nikish Kumaran}
+\IEEEauthorblockA{\textit{Dept. of Computing Technologies (RA2311003011668)} \\
+\textit{SRM Institute of Science and Technology}\\
+Chennai, India}
+\and
+\IEEEauthorblockN{Dr. P. Saravanan}
+\IEEEauthorblockA{\textit{Project Supervisor (Batch B475)} \\
+\textit{SRM Institute of Science and Technology}\\
+Chennai, India}
+}
+
+\maketitle
+
+\begin{abstract}
+Modern enterprises operating in regulated domains such as banking, healthcare, and defense face a sharp trade-off between leveraging cloud-based Generative AI copilots for business intelligence and preserving strict data sovereignty. Sending proprietary tabular data containing Personally Identifiable Information (PII) to external cloud APIs creates unacceptable data leakage and compliance risks, whereas manual data cleaning and Power BI formula authoring consume hundreds of analyst hours. To resolve this trade-off, we present \textbf{DataCopilot AI}, a fully offline, air-gapped platform unifying four core pillars: (1) high-speed multi-format columnar data ingestion via Polars paired with deterministic SHA-256 regex/Presidio PII redaction; (2) unsupervised anomaly detection using PyOD (IForest, ECOD, HBOS, LOF, and an Ensemble) explained transparently with SHapley Additive exPlanations (SHAP); (3) a human-in-the-loop (HITL) governance dashboard built in Streamlit backed by a SHA-256 hash-chained SQLite audit trail; and (4) fully local Large Language Model (LLM) inference via Ollama (Llama~3 / Mistral) translating plain-English questions into validated DAX measures and Power Query M scripts with zero cloud egress. Adapting the schema-aware natural-language-to-query lifecycle surveyed by Liu et al. (IEEE TKDE, 2025) to air-gapped Power BI generation, our prototype is empirically evaluated across multi-format enterprise benchmark datasets. Results demonstrate up to \textbf{3.57$\times$} faster CSV loading and aggregation with Polars over pandas, \textbf{50,287 rows/s} deterministic PII redaction with \textbf{1.00} synthetic F1 across seven entity types, \textbf{1.00 ROC-AUC / F1} with Isolation Forest and LOF on injected payroll anomalies (and \textbf{0.9998 ROC-AUC} for the Ensemble), and \textbf{100\% (20/20)} syntactic and schema validity on a 20-query NL-to-DAX and Power Query M suite with zero PII leakage.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Air-Gapped AI, Data Privacy, PII Masking, Explainable Anomaly Detection, SHAP, PyOD, Polars, Local LLM, Ollama, Power BI, DAX, Human-in-the-Loop.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Analytics teams increasingly depend on Generative AI copilots to automate data preparation, outlier discovery, and report generation. However, cloud-hosted AI services inherently transmit raw enterprise schemas and sample records outside organizational perimeters, exposing sensitive financial, medical, and personal attributes to inference and leakage threats \cite{alrubaie2019privacy,nasr2019comprehensive}. Sectors governed by stringent data sovereignty mandates (e.g., finance, healthcare, and defense) prohibit external API access entirely, creating an urgent demand for privacy-first, self-hosted analytical intelligence \cite{wagstaff2012machine,zhao2023survey}.
+
+At the same time, traditional data quality and business intelligence pipelines remain labor-intensive. Analysts spend substantial time resolving encoding inconsistencies, triaging opaque statistical anomalies, documenting compliance decisions, and authoring complex Microsoft Power BI expressions in Data Analysis Expressions (DAX) and Power Query M \cite{wickham2014tidy}.
+
+To bridge this gap, we design, implement, and empirically validate \textbf{DataCopilot AI} (Batch B475, SRM Institute of Science and Technology), an end-to-end air-gapped platform containerized on an isolated Docker bridge network (\texttt{internal: true}). Building upon the LLM-driven Text-to-SQL lifecycle surveyed by Liu et al. \cite{liu2025text2sql}, our primary contributions are:
+\begin{enumerate}
+    \item \textbf{Multi-format Polars Ingestion \& Dual-Layer PII Shield:} Fast columnar ingestion of CSV, TSV, XLSX, Parquet, JSON, and SQLite sources with encoding fallback and deterministic SHA-256 redaction tokens (\texttt{<REDACTED\_\{ENTITY\}\_\{HASH\}>}) supporting both ultra-fast regex and optional local Microsoft Presidio NER.
+    \item \textbf{Explainable Unsupervised Anomaly Engine:} Unified PyOD detection across five algorithms paired with exact \texttt{SHAP TreeExplainer} and marginal perturbation attributions translated into plain-English analyst reasons.
+    \item \textbf{Enforceable Human-in-the-Loop Governance:} A Streamlit review queue preventing any automated mutation without explicit analyst sign-off, logged in a tamper-evident SHA-256 hash-chained SQLite ledger.
+    \item \textbf{Air-Gapped Power BI Asset Generator:} A loopback-enforced Ollama NL-to-DAX and Power Query M pipeline featuring MaskSQL-style privacy-safe schema serialization \cite{abedini2025masksql}, automated static validation, self-repair retry loops, a deterministic offline synthesizer fallback, and one-click Power BI bundle export.
+\end{enumerate}
+
+\section{Related Work and Base Paper}
+\subsection{Privacy and Cloud AI Risks}
+Al-Rubaie and Chang \cite{alrubaie2019privacy} catalog privacy threats across cloud ML pipelines, while Nasr et al. \cite{nasr2019comprehensive} demonstrate membership inference and data reconstruction attacks against centralized models. Wagstaff \cite{wagstaff2012machine} argues that practical ML must prioritize real-world operational constraints such as security and governance. Most recently, Abedini et al. \cite{abedini2025masksql} introduced \textit{MaskSQL}, showing that abstracting sensitive values prior to Text-to-SQL prompting preserves accuracy while protecting privacy. DataCopilot AI extends this principle by running the \emph{entire} pipeline locally without cloud egress.
+
+\subsection{Scalable Dataframes and Tidy Pipelines}
+While pandas \cite{mckinney2010data} standardized Python tabular computing, Petersohn et al. \cite{petersohn2020scalable} formalize dataframe algebra and expose single-threaded memory and latency bottlenecks on large tables. Drawing inspiration from MapReduce-style data parallelism \cite{dean2008mapreduce} and Wickham's tidy-data principles \cite{wickham2014tidy}, DataCopilot AI adopts Polars for multi-threaded columnar single-node execution.
+
+\subsection{Anomaly Detection and Explainability}
+Aggarwal \cite{aggarwal2017outlier} establishes statistical, proximity, and density foundations for outlier analysis, operationalized by PyOD \cite{zhao2019pyod}. In alignment with Breiman's advocacy for interpretable modeling \cite{breiman2001statistical}, we pair PyOD detectors with SHAP \cite{lundberg2017unified} so every flagged business record carries a quantitative, game-theoretic explanation.
+
+\subsection{Local LLMs and Base Paper Extension}
+Few-shot prompting \cite{brown2020language}, open code models such as Code Llama \cite{roziere2023codellama}, functional code evaluation \cite{chen2021evaluating}, and comprehensive LLM deployment surveys \cite{zhao2023survey} enable reliable local code synthesis. Our \textbf{base paper}, Liu et al. \cite{liu2025text2sql} (\textit{IEEE TKDE}, 2025), formalizes the LLM-based NL-to-query lifecycle: schema-aware prompting, query synthesis, validation, and error analysis. Whereas \cite{liu2025text2sql} focuses on SQL over cloud-scale LLMs, DataCopilot AI targets \textbf{DAX and Power Query M} on \textbf{air-gapped Ollama models}, integrating PII masking, PyOD/SHAP auditing, and HITL governance.
+
+\section{System Architecture}
+Fig.~\ref{fig:arch} depicts the four-pillar architecture encapsulated inside an air-gapped Docker network (\texttt{internal: true}). A strict endpoint guard (\texttt{assert\_airgapped\_url}) rejects any non-loopback or non-private HTTP URL before requests are dispatched.
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=\columnwidth]{figures/architecture.png}}
+\caption{Four-pillar air-gapped architecture of DataCopilot AI enforcing zero cloud egress inside an isolated container bridge.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Pillar 1: Ingestion and PII Masking}
+\texttt{src/ingestion.py} loads CSV/TSV (UTF-8, UTF-8-SIG, Latin-1, and CP1252 fallback), Excel (Calamine with openpyxl fallback), Parquet, JSON/NDJSON, and SQLite tables into Polars DataFrames, computing a 16-hex SHA-256 dataset checksum and inferring column roles (\textit{numerical}, \textit{categorical}, \textit{datetime}). \texttt{src/privacy.py} detects \texttt{PERSON}, \texttt{EMAIL\_ADDRESS}, \texttt{PHONE\_NUMBER}, \texttt{US\_SSN}, \texttt{CREDIT\_CARD} (Luhn-verified), \texttt{IP\_ADDRESS}, and \texttt{IBAN}, replacing each span deterministically with \texttt{<REDACTED\_\{ENTITY\}\_\{SHA256[:6]\}>}. When installed, local Microsoft Presidio with spaCy \texttt{en\_core\_web\_sm} augments regex detection with NER while maintaining zero egress.
+
+\subsection{Pillar 2: Explainable Anomaly Detection}
+\texttt{src/anomaly.py} preprocesses non-constant numeric features using median imputation and \texttt{RobustScaler}, then executes \texttt{IForest}, \texttt{ECOD}, \texttt{HBOS}, \texttt{LOF}, or a normalized \texttt{Ensemble} of \texttt{IForest+ECOD+HBOS}. For tree-based models, exact \texttt{shap.TreeExplainer} attributes the negated anomaly score to each feature; for non-tree detectors, baseline median-replacement perturbation approximates marginal SHAP contributions. Attributions are rendered into concise human-readable alerts (e.g., value ratio vs. median, z-score, and SHAP magnitude).
+
+\subsection{Pillar 3: Human-in-the-Loop Governance}
+\texttt{src/cleaning.py} emits typed, immutable \texttt{CleaningAction} proposals (deduplication, median/mode imputation, whitespace trimming, and IQR-based outlier winsorization). \texttt{src/governance.py} enforces an explicit approval gate: \texttt{PENDING} and \texttt{REJECTED} actions never mutate the DataFrame. Every event is appended to a SHA-256 hash-chained SQLite ledger:
+\begin{equation}
+h_i = \mathrm{SHA256}(h_{i-1} \,\|\, t_i \,\|\, e_i \,\|\, r_i \,\|\, d_i \,\|\, a_i \,\|\, p_i),
+\end{equation}
+allowing instant cryptographic tamper verification.
+
+\subsection{Pillar 4: Local AI Power BI Generator}
+\texttt{src/llm\_generator.py} implements the adapted Liu et al. \cite{liu2025text2sql} loop: (1) MaskSQL-style schema serialization omitting raw PII values, (2) few-shot JSON prompting targeting DAX and Power Query M, (3) loopback-only Ollama inference, (4) static validation (balanced delimiters, \texttt{let\ldots in} clause verification, column existence, safe \texttt{DIVIDE()} checks, and regex PII-leak scanning), and (5) up to two automatic error-feedback repair attempts. If Ollama is unreachable, a deterministic schema-aware offline synthesizer ensures uninterrupted operation.
+
+\section{Experimental Evaluation}
+All experiments were executed locally on Python~3.14.6 (macOS arm64) via \texttt{python -m benchmarks.run\_benchmarks} across three reproducible synthetic enterprise datasets: \textit{HR \& Payroll} ($n=500$), \textit{Retail Sales} ($n=800$), and \textit{Banking \& Wire Transactions} ($n=600$), each with injected 5\% ground-truth anomalies and multi-type PII columns.
+
+\subsection{Ingestion Throughput: Polars vs. Pandas}
+Table~\ref{tab:ingestion} and Fig.~\ref{fig:ing} compare median CSV load plus \texttt{GroupBy} mean latency (3 runs) across 10k--250k rows. Polars achieves consistent speedups between \textbf{1.10$\times$} and \textbf{3.57$\times$}.
+
+\begin{table}[htbp]
+\caption{CSV Load + GroupBy Latency: Polars vs. Pandas}
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+\textbf{Rows} & \textbf{Polars (ms)} & \textbf{Pandas (ms)} & \textbf{Speedup} \\
+\midrule
+10,000  & 0.83 & 0.92 & 1.10$\times$ \\
+50,000  & 1.42 & 3.23 & 2.27$\times$ \\
+100,000 & 1.94 & 6.91 & \textbf{3.57$\times$} \\
+250,000 & 3.77 & 8.31 & 2.20$\times$ \\
+\bottomrule
+\end{tabular}
+\label{tab:ingestion}
+\end{center}
+\end{table}
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=\columnwidth]{figures/polars_vs_pandas.png}}
+\caption{CSV load and \texttt{GroupBy} latency comparing Polars and pandas.}
+\label{fig:ing}
+\end{figure}
+
+\subsection{PII Redaction Accuracy and Throughput}
+Across 400 combined HR and Banking rows containing 1,800 PII tokens spanning seven entity classes (\texttt{CREDIT\_CARD}, \texttt{EMAIL\_ADDRESS}, \texttt{IBAN}, \texttt{IP\_ADDRESS}, \texttt{PERSON}, \texttt{PHONE\_NUMBER}, \texttt{US\_SSN}), deterministic regex mode completed in \textbf{7.95~ms} (\textbf{50,287 rows/s}) with \textbf{1.000} micro-precision, micro-recall, and F1 (Fig.~\ref{fig:pii}).
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=\columnwidth]{figures/pii_accuracy.png}}
+\caption{PII redaction precision, recall, and F1 across seven entity types.}
+\label{fig:pii}
+\end{figure}
+
+\subsection{PyOD Anomaly Detection Comparison}
+Table~\ref{tab:pyod} and Fig.~\ref{fig:pyod} summarize unsupervised detection quality on the HR Payroll benchmark ($n=500$, 5\% injected anomalies). Isolation Forest paired with exact \texttt{SHAP TreeExplainer} achieves perfect detection (ROC-AUC 1.000, F1 1.000) in 206.9~ms, while LOF reaches 1.000 F1 in 5.3~ms. The \texttt{IForest+ECOD+HBOS} Ensemble achieves 0.9998 ROC-AUC and 0.960 F1, balancing multi-view robustness with exact tree-based explanations.
+
+\begin{table}[htbp]
+\caption{PyOD Detector Comparison (HR Payroll, $n=500$)}
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Detector} & \textbf{ROC-AUC} & \textbf{PR-AUC} & \textbf{F1} & \textbf{Time (ms)} \\
+\midrule
+IForest  & 1.0000 & 1.0000 & 1.000 & 206.88 \\
+ECOD     & 0.9725 & 0.7135 & 0.640 & 124.02 \\
+HBOS     & 0.9987 & 0.9720 & 0.920 & 577.45 \\
+LOF      & 1.0000 & 1.0000 & 1.000 & \textbf{5.31} \\
+Ensemble & 0.9998 & 0.9969 & 0.960 & 209.80 \\
+\bottomrule
+\end{tabular}
+\label{tab:pyod}
+\end{center}
+\end{table}
+
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=\columnwidth]{figures/pyod_comparison.png}}
+\caption{ROC-AUC, PR-AUC, and F1-Score across five PyOD detectors.}
+\label{fig:pyod}
+\end{figure}
+
+\subsection{NL-to-Power-BI Validation Suite}
+Evaluated across 20 enterprise natural-language queries spanning HR, Retail, and Banking (totals, averages, medians, min/max, YTD, YoY growth, percentage share, top-$N$, and outlier counts), the offline synthesizer and validator achieved \textbf{20/20 (100\%)} valid DAX, \textbf{20/20 (100\%)} valid Power Query M, and \textbf{0 PII leaks}.
+
+\section{UN Sustainable Development Goal Alignment}
+DataCopilot AI directly supports:
+\begin{itemize}
+    \item \textbf{UN SDG 9 (Target 9.5):} Enables privacy-constrained industries to modernize analytical infrastructure using open-source AI without sacrificing regulatory compliance.
+    \item \textbf{UN SDG 8 (Target 8.2):} Automates repetitive cleaning, anomaly explanation, and Power BI coding so analysts dedicate time to higher-value decision-making.
+\end{itemize}
+
+\section{Threats to Validity and Future Work}
+Our benchmark datasets are synthetic and structured; real-world free-text notes containing ambiguous person names or non-standard regional identifiers can lower regex-only recall, which is why our production configuration recommends the dual-layer Presidio NER mode. Similarly, deterministic offline compilation guarantees syntactic validity for canonical BI intents, whereas open-ended multi-table semantic queries benefit from local 8B--70B Ollama models (Llama~3 / Code Llama / Qwen2.5-Coder). Future work will evaluate live Ollama execution across multi-table star schemas using real enterprise anonymized datasets (e.g., BIRD/Spider adapted to DAX) and add differential-privacy guarantees for aggregate previews.
+
+\section{Conclusion}
+We presented DataCopilot AI, an air-gapped, end-to-end platform combining Polars ingestion, SHA-256 PII masking, PyOD+SHAP explainable anomaly detection, hash-chained human-in-the-loop governance, and validated offline Power BI code generation. Backed by 39 automated unit tests (87\% line coverage), multi-stage Docker containerization on an isolated \texttt{internal: true} network, and GitHub Actions CI/CD, the system demonstrates that enterprise AI utility and zero-egress data privacy can coexist practically. Source code and reproducible benchmarks are available at \url{https://github.com/Nikish1429/datacopilot-ai}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

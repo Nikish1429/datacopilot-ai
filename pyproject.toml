@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datacopilot-ai"
+version = "1.0.0"
+description = "Air-Gapped AI Data Copilot & Power BI Generator (Polars, PyOD, SHAP, Ollama)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Karthik Jinkala" },
+    { name = "R. Nikish Kumaran" },
+]
+keywords = [
+    "air-gapped-ai",
+    "pii-masking",
+    "anomaly-detection",
+    "shap",
+    "pyod",
+    "polars",
+    "ollama",
+    "power-bi",
+    "dax",
+    "human-in-the-loop",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py311", "py312"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["."]

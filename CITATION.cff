@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use DataCopilot AI in your research or teaching, please cite it using the metadata below."
+type: software
+title: "DataCopilot AI: Air-Gapped AI Data Copilot & Power BI Generator"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/Nikish1429/datacopilot-ai"
+authors:
+  - family-names: "Jinkala"
+    given-names: "Karthik"
+    affiliation: "SRM Institute of Science & Technology (RA2311003011623)"
+  - family-names: "Kumaran"
+    given-names: "R. Nikish"
+    affiliation: "SRM Institute of Science & Technology (RA2311003011668)"
+keywords:
+  - air-gapped-ai
+  - pii-masking
+  - explainable-anomaly-detection
+  - shap
+  - pyod
+  - polars
+  - ollama
+  - power-bi
+  - dax
+  - human-in-the-loop
