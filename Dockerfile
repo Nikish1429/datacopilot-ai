@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     gcc \
     && rm -rf /var/lib/apt/lists/*
 
-COPY requirements-lite.txt requirements.txt ./
+COPY requirements.txt requirements-presidio.txt ./
 ARG INSTALL_PRESIDIO=false
 
 RUN python -m venv /opt/venv
@@ -22,10 +22,10 @@ ENV PATH="/opt/venv/bin:$PATH"
 
 RUN pip install --upgrade pip && \
     if [ "$INSTALL_PRESIDIO" = "true" ]; then \
-        pip install -r requirements.txt && \
+        pip install -r requirements-presidio.txt && \
         python -m spacy download en_core_web_sm; \
     else \
-        pip install -r requirements-lite.txt; \
+        pip install -r requirements.txt; \
     fi
 
 # ==============================================================================

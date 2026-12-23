@@ -73,11 +73,11 @@ cd datacopilot-ai
 python3 -m venv .venv
 source .venv/bin/activate
 
-# Lightweight install (Regex PII + PyOD + SHAP + Streamlit)
-pip install -r requirements-lite.txt
+# Default install (Regex PII + PyOD + SHAP + Streamlit)
+pip install -r requirements.txt
 
 # OR full install with local Microsoft Presidio + spaCy NER
-# pip install -r requirements.txt && python -m spacy download en_core_web_sm
+# pip install -r requirements-presidio.txt && python -m spacy download en_core_web_sm
 
 # Launch the interactive dashboard
 streamlit run app.py
@@ -106,7 +106,7 @@ Open **http://localhost:8501** in your browser.
 To publish a public demo showcasing the interface on synthetic data (using the deterministic offline Power BI synthesizer):
 1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
 2. Click **New app** → Select repo `Nikish1429/datacopilot-ai`, branch `main`, main file `app.py`.
-3. Streamlit installs `requirements-lite.txt` automatically (zero heavy NLP weights needed!).
+3. Streamlit installs `requirements.txt` automatically (lean, fast build — zero heavy NLP weights needed!).
 
 ---
 
